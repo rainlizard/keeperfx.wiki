@@ -10,7 +10,7 @@ This will increase the number of simultaneous jobs running to greatly increase c
 3) Keep in mind that subsequent compiles (running `make -j8 standard` again) will be much faster because everything gets cached (but I think you have to leave the previous .exe that was created in the /bin/ folder for the cache to work?). However, remember that "make clean" will remove the "cached" status and your compile will take a long time again.
 `make clean` is necessary to use when altering certain files in the source code. If you alter those kinds of files but fail to run "make clean" you'll have unexpected bugs or crashes when running game, so be careful.
 
-4) If you're on Windows, your compile will be a fair bit slower in comparison to Linux. The remedy to that is to have the KeeperFX source be in the special WSL directory. Running "wsl make standard" in a command prompt while the source code is in a Windows directory such as "C:\keeperfx\" is not good enough, it matters a lot where your files are stored.
+4) If you're on Windows, your compile will be a fair bit slower in comparison to Linux. The remedy to that is to have the KeeperFX source be in the special WSL directory. Running "wsl make standard" in a command prompt while the source code is in a Windows directory such as `C:\keeperfx\` is not good enough, it matters a lot where your files are stored.
 
 ### Setting up WSL build environment for Windows
 
@@ -28,33 +28,41 @@ This command will delete the instance and all its data. Remember to back up any 
 
 3) Set your username and password. This is an operating system so your username will be used in the name of your directory like /home/username/keeperfx/.
 
-4) Run WSL.exe (type "WSL" while on your start menu, or type WSL into a command prompt, or type WSL into a Run prompt)
+4) Run WSL.exe (type `WSL` while on your start menu, or type `WSL` into a command prompt or Run prompt)
 
 It'll look something like this:
 
 
 // You should start out on /home/username/ but if not, then this will take you there
+```
 cd /home/rainlizard/
-
+```
 // This will copy the entire keeperfx source code to your /home/keeperfx/ (the keeperfx folder is created automatically)
 // Note that you should avoid directly copying and pasting files from a Windows directory ("C:\keeperfx\") to the WSL directory, instead let the git clone command do it
+```
 git clone https://github.com/rainlizard/keeperfx
+```
 
 // This changes directory, navigating to your keeperfx directory
+```
 cd /home/rainlizard/keeperfx/
-
+```
 
 // This command installs the application "make" into your emulated Linux Ubuntu OS.
+```
 sudo apt install make
-
+```
 // This command installs mingw which is necessary for compilation
+```
 sudo apt-get install gcc-mingw-w64-i686
 sudo apt-get update
 sudo apt-get install g++-mingw-w64
+```
 
-// Be sure you're navigated to /home/rainlizard/keeperfx/ before you run this, or it won't work
+// Be sure you're navigated to `/home/rainlizard/keeperfx/` before you run this, or it won't work
+```
 make -j8 standard
-
+```
 Create a shortcut to your WSL directory and put it on your desktop or somewhere easy to find.
 
 To edit the source code on the WSL directory you'll want to download VSCode and install the WSL plugin.
