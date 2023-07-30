@@ -68,7 +68,8 @@ To edit the source code on the WSL directory you'll want to download VSCode and 
 
 You can set up Github Desktop to point to the WSL directory and use it as normal - it makes github desktop behave a little slower because it's basically performing actions cross-platform but it's still very usable. Github Desktop will make it easier to submit pull requests, so that your edits can be official.
 
-::::::: Further automation :::::::
+### Further automation
+
 After a successful compile you can set up the executable to be automatically copied over to your KeeperFX directory. Here's a basic script if you're using WSL on Windows:
 
 Here's a more advanced script that runs gdb.exe to help trace crashes:
