@@ -7,9 +7,7 @@ This will increase the number of simultaneous jobs running to greatly increase c
 
 2) Be sure you're putting the KeeperFX source code on an SSD rather than a HDD. That'll definitely help.
 
-3) Keep in mind that subsequent compiles (running `make -j8 standard` again) will be much faster because everything gets cached (but I think you have to leave the previous .exe that was created in the /bin/ folder for the cache to work?). Remember that `make clean` will remove the "cached" status and your compile will take a long time again.
-
-`make clean` is necessary to use when altering certain files in the source code. If you alter those kinds of files but fail to run "make clean" you'll have unexpected bugs or crashes when running game, so be careful.
+3) Keep in mind that subsequent compiles (running `make -j8 standard` again) will be much faster because everything gets cached (but I think you have to leave the previous .exe that was created in the /bin/ folder for the cache to work?). Remember that `make clean` will remove the "cached" status and your compile will take a long time again. `make clean` is necessary to use when altering certain files in the source code. If you alter those kinds of files but fail to run `make clean` you'll have unexpected bugs or crashes when running game, so be careful.
 
 4) If you're on Windows, your compile will be a fair bit slower in comparison to Linux. The remedy to that is to have the KeeperFX source be in the special WSL directory. Running "wsl make standard" in a command prompt while the source code is in a Windows directory such as `C:\keeperfx\` is not good enough, it matters a lot where your files are stored.
 
