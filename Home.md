@@ -1,4 +1,4 @@
-### Compilation speeds
+### Compilation speed
 For developing KeeperFX to be an enjoyable experience you'll want to get that compilation time to be as low as possible. The iteration loop of "change something -> see result -> repeat" being quick and snappy is important for developing to be fun.
 
 1) Be sure you're putting the KeeperFX source code on an SSD rather than a HDD. That'll definitely help.
