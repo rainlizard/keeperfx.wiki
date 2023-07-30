@@ -1,11 +1,11 @@
 ### Compilation speed
 Making the iteration loop of _"change something -> see result -> repeat"_ as quick and snappy as possible is key to making development an enjoyable experience. Read on for tips on reducing compilation time.
 
-1) Be sure you're putting the KeeperFX source code on an SSD rather than a HDD. That'll definitely help.
-
-2) Don't forget about `-j8`, you use it like so:
+1) Don't forget about `-j8`, you use it like so:
 `make -j8 standard`
 This will increase the number of simultaneous jobs running to greatly increase compilation speed. This applies to both Windows and Linux.
+
+2) Be sure you're putting the KeeperFX source code on an SSD rather than a HDD. That'll definitely help.
 
 3) Keep in mind that subsequent compiles (running `make -j8 standard` again) will be much faster because everything gets cached (but I think you have to leave the previous .exe that was created in the /bin/ folder for the cache to work?). However, remember that "make clean" will remove the "cached" status and your compile will take a long time again.
 `make clean` is necessary to use when altering certain files in the source code. If you alter those kinds of files but fail to run "make clean" you'll have unexpected bugs or crashes when running game, so be careful.
