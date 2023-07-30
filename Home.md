@@ -1,5 +1,5 @@
 ### Compilation speed
-For developing KeeperFX to be an enjoyable experience you'll want to get that compilation time to be as low as possible. The iteration loop of "change something -> see result -> repeat" being quick and snappy is important for developing to be fun.
+Making the iteration loop of _"change something -> see result -> repeat"_ as quick and snappy as possible is key for developing KeeperFX to be an enjoyable experience. Read on for tips on reducing compilation time.
 
 1) Be sure you're putting the KeeperFX source code on an SSD rather than a HDD. That'll definitely help.
 
@@ -70,5 +70,8 @@ To edit the source code on the WSL directory you'll want to download VSCode and 
 You can set up Github Desktop to point to the WSL directory and use it as normal - it makes github desktop behave a little slower because it's basically performing actions cross-platform but it's still very usable. Github Desktop will make it easier to submit pull requests, so that your edits can be official.
 
 ::::::: Further automation :::::::
+After a successful compile you can set up the executable to be automatically copied over to your KeeperFX directory. Here's a basic script if you're using WSL on Windows:
 
-Automatically copying the executable
+Here's a more advanced script that runs gdb.exe to help trace crashes:
+
+In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
