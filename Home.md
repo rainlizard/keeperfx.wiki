@@ -14,7 +14,7 @@ This will increase the number of simultaneous jobs running to greatly increase c
 
 ### Setting up WSL build environment for Windows
 
-WSL is like emulating Linux on Windows. On Windows you'll be storing the KeeperFX source code in a special fancy directory that's treated like Linux is.
+This step by step guide will help you install the KeeperFX source code to the WSL directory. This special directory treats the files as if they were on Linux, allowing for faster compilation time. Compiling the source code inside a Windows directory (such as `C:\keeperfx\`) is possible but that will be slower.
 
 1) First, remove any old previous WSL environment to start from scratch. This step can be necessary to fix compilation errors. (WARNING: This will delete all files in your WSL)
 To reset your Windows Subsystem for Linux (WSL) directory completely, you can uninstall and reinstall it. Here's how:
