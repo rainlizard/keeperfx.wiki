@@ -1,5 +1,5 @@
 ### Compilation speed
-Making the iteration loop of _"change something -> see result -> repeat"_ as quick and snappy as possible is key to making development an enjoyable experience. Read on for tips on reducing compilation time.
+The iteration loop of _"change something -> see result -> repeat"_ being as quick and snappy as possible is key to making development an enjoyable experience. Here's some tips for reducing compilation time:
 
 1) Don't forget about `-j8`, you use it like so:
 `make -j8 standard`
@@ -70,7 +70,7 @@ You can set up Github Desktop to point to the WSL directory and use it as normal
 
 ### Further automation
 
-After a successful compile you can set up the executable to be automatically copied over to your KeeperFX directory. Here's a basic script if you're using WSL on Windows:
+After a successful compile your  you can set up the executable to be automatically copied over to your KeeperFX directory. Here's a basic script if you're using WSL on Windows:
 
 Here's a more advanced script that runs gdb.exe to help trace crashes:
 
