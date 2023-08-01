@@ -66,7 +66,7 @@ To edit the source code on the WSL directory you'll want to:
 1. Download [VSCode](https://code.visualstudio.com/)
 2. In the `Extensions` tab search for "WSL" and install the WSL plugin.
 3. Click the blue symbol in the bottom left corner to "Open a remote window" and open a WSL connection
-4. Click `File -> Open Folder` and select your keeperfx folder
+4. Click `File -> Open Folder` and select your keeperfx folder, perhaps located in `/home/username/keeperfx`
 
 You can set up Github Desktop to point to the WSL directory and use Github Desktop as normal - it does behave a little slower than usual because it's performing actions cross-platform but it's still very usable. When you `Add a local repository` the file path should be that of your keeperfx folder in your WSL directory. It might look something like: `\\wsl.localhost\Ubuntu-22.04\home\username\keeperfx`
 
