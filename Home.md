@@ -13,7 +13,7 @@ The iteration loop of _"change something -> see result -> repeat"_ being as quic
 
 This step by step guide will help you install the KeeperFX source code to the WSL directory. This special directory treats the files as if they were on Linux, allowing for faster compilation time. Compiling the source code inside a Windows directory (such as `C:\keeperfx\`) is possible but that will be slower.
 
-1) First, remove any old previous WSL environment to start from scratch. This step can be necessary to fix compilation errors. (WARNING: This will delete all files in your WSL)
+1) Remove any previous WSL environment. This step will delete all files in your WSL directory, starting from scratch can resolve compilation errors.
 To reset your Windows Subsystem for Linux (WSL) directory completely, you can uninstall and reinstall it. Here's how:
 Open PowerShell as Administrator and run this command to list the installed distributions:
 wsl --list --verbose
