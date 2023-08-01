@@ -1,13 +1,11 @@
 ### Compilation speed
 The iteration loop of _"change something -> see result -> repeat"_ being as quick and snappy as possible is key to making development an enjoyable experience. Here's some tips for reducing compilation time:
 
-1) Don't forget about `-j8`, you use it like so:
-`make -j8 standard`
-This will increase the number of simultaneous jobs running to greatly increase compilation speed. This applies to both Windows and Linux.
+1) Use the `-j8` argument like so: `make -j8 standard` and this will increase the number of simultaneous jobs running to greatly increase compilation speed. Works on both Windows and Linux.
 
-2) Be sure you're putting the KeeperFX source code on an SSD rather than a HDD, so that it can handle more small files faster. A more powerful PC in general may help too.
+2) Be sure you're installing the KeeperFX source code to an SSD rather than a HDD, so that it can handle more small files faster. A more powerful PC in general will certainly help too.
 
-3) Keep in mind that subsequent compiles (running `make -j8 standard` again) will be much faster because everything gets cached (but I think you have to leave the previous .exe that was created in the /bin/ folder for the cache to work?). Remember that `make clean` will remove the "cached" status and your compile will take a long time again. `make clean` is necessary to use when altering certain files in the source code. If you alter those kinds of files but fail to run `make clean` you'll have unexpected bugs or crashes when running game, so be careful.
+3) Keep in mind that subsequent compiles (running `make -j8 standard` again) will be much faster because everything gets cached after the first compile (but I think you have to leave the previous .exe that was created in the /bin/ folder for the cache to work?). Remember that `make clean` will remove the "cached" status and your compile will take a long time again. `make clean` is necessary to use when altering certain files in the source code. If you alter those kinds of files but fail to run `make clean` you'll have unexpected bugs or crashes when running game, so be careful.
 
 4) If you're on Windows, your compile will be a fair bit slower in comparison to Linux. There is a remedy to this which will get you Linux speeds, and that's for the KeeperFX source to be installed inside the **WSL directory**, as opposed to a Windows directory such as `C:\keeperfx\`. It matters a lot where your files are stored. Read on to set up the WSL build environment and install to the WSL directory...
 
