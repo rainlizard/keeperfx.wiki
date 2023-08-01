@@ -60,11 +60,15 @@ sudo apt-get install g++-mingw-w64
 ```
 make -j8 standard
 ```
-Create a shortcut to your WSL directory and put it on your desktop or somewhere easy to find.
+Enter `\\wsl$` into the File Explorer's address bar to access your WSL folder, or right click on your desktop go to `New -> Shortcut`, type in `\\wsl$` and this shortcut will take you to the WSL directory where you can see your Linux files and navigate to the KeeperFX source that you've cloned.
 
-To edit the source code on the WSL directory you'll want to download VSCode and install the WSL plugin.
+To edit the source code on the WSL directory you'll want to:
+1. Download [VSCode](https://code.visualstudio.com/)
+2. In the `Extensions` tab search for "WSL" and install the WSL plugin.
+3. Click the blue symbol in the bottom left corner to "Open a remote window" and open a WSL connection
+4. Click `File -> Open Folder` and select your keeperfx folder
 
-You can set up Github Desktop to point to the WSL directory and use it as normal - it makes github desktop behave a little slower because it's basically performing actions cross-platform but it's still very usable. Github Desktop will make it easier to submit pull requests, so that your edits can be official.
+You can set up Github Desktop to point to the WSL directory and use Github Desktop as normal - it does behave a little slower than usual because it's performing actions cross-platform but it's still very usable. When you `Add a local repository` the file path should be that of your keeperfx folder in your WSL directory. It might look something like: `\\wsl.localhost\Ubuntu-22.04\home\username\keeperfx`
 
 ### Further automation
 
