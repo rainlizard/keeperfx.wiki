@@ -16,8 +16,11 @@
 
 4. **Get the Source Code:** 
 
-   - Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git` Clone to an SSD for fastest compilation.
-
+   - Open a terminal or command prompt and clone the KeeperFX source code using the command:
+      ```
+      git clone https://github.com/dkfans/keeperfx.git
+      ```
+      Clone to an SSD for fastest compilation.
    - (Windows) Windows users can alternatively use [Github Desktop](https://desktop.github.com/) for cloning.
 
 5. **Open the Project in VSCode:** Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you cloned the KeeperFX source code.
@@ -28,7 +31,7 @@
 
    - (Windows) Enter WSL mode by typing `wsl` into VSCode's terminal.
 
-   - Type `make -j8 standard` to compile the project. The compiled files will be outputted to the /bin/ subfolder of where you cloned the keeperfx source.
+   - Type `make -j8 standard` to compile the project. The compiled files will be outputted to the /bin/ subfolder of your keeperfx source.
 
 8. **Run the Game:** The compiled files will be in the /bin/ folder, install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
