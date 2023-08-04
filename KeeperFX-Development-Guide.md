@@ -32,9 +32,9 @@
 
 8. **Run the Game:** The compiled files will be in the /bin/ folder, install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
-## Using the WSL filesystem (Windows Only)
+## Using the faster WSL filesystem (Windows Only)
 
-If you're using Windows and want your compile speeds to be twice as fast, then follow these steps:
+If you're on Windows and want your compile speeds to be twice as fast, then follow these steps:
 
 1. **Install VSCode Extensions:** Install the `Remote - WSL` and `C/C++` extensions from the VSCode marketplace.
 
