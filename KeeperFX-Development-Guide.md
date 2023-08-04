@@ -1,4 +1,6 @@
-1. **Install Visual Studio Code:** Download and install Visual Studio Code from the official site.
+## Basics
+
+1. **Install Visual Studio Code:** Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
 2. **Install WSL:** Install Windows Subsystem for Linux (WSL) following Microsoft's official guide.
 
@@ -16,6 +18,8 @@
 
    For Linux: Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git`
 
+   Clone the source to an SSD for fastest compilation.
+
 6. **Open the Project in VSCode:** Open Visual Studio Code, click on File > Open Folder, and navigate to the directory where you downloaded or cloned the KeeperFX source code.
 
 7. **Compile the Project:** 
@@ -26,9 +30,9 @@
 
 8. **Run the Game:** Install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
-**Windows WSL and Automation:**
+## Windows WSL:
 
-If you want your compile speeds to be twice as fast, read this section.
+Read this section if you want your compile speeds to be twice as fast on Windows.
 
 1. **Install VSCode Extensions:** Install the `Remote - WSL` and `C/C++` extensions from the VSCode marketplace.
 
@@ -44,8 +48,13 @@ If you want your compile speeds to be twice as fast, read this section.
 
 7. **Run the Game:** Install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
-**Debugging on Linux:**
+## Automation
 
-You can debug the compiled binary using gdb. Set a breakpoint in VSCode and start debugging by pressing `F5`.
+
+
+
+## Debugging
+
+Who knows.
 
 **Note:** Remember to install the KeeperFX source code to an SSD for faster compilation. Also, subsequent compiles will be much faster due to caching. However, if you alter certain files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
