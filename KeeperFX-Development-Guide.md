@@ -6,17 +6,17 @@
 
 3. **Install required tools:** 
 
-   For Windows: Download and install MinGW (Minimalist GNU for Windows) from the official MinGW website.
+   - For Windows: Download and install MinGW (Minimalist GNU for Windows) from the official MinGW website.
 
-   For Linux: Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
+   - For Linux: Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
 
 4. **Prepare Your WSL Environment:** Reset your WSL if necessary and reinstall it from the Microsoft Store. Install the necessary packages (make, unzip, gcc, g++, gcc-mingw-w64-i686, g++-mingw-w64-i686) using the command: `sudo apt install [package name]`.
 
 5. **Get the Source Code:** 
 
-   For Windows: Download and install Github Desktop, or use the command line, to clone the KeeperFX source code from the repository on Github.
+   - For Windows: Download and install Github Desktop, or use the command line, to clone the KeeperFX source code from the repository on Github.
 
-   For Linux: Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git`
+   - For Linux: Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git`
 
    Clone the source to an SSD for fastest compilation.
 
@@ -24,9 +24,9 @@
 
 7. **Compile the Project:** 
 
-   For Windows: Press `Ctrl + ~` to open a new terminal in VSCode. Type `wsl make -j8 standard` and press Enter to compile the project using parallel jobs to increase compilation speed.
+   - For Windows: Press `Ctrl + ~` to open a new terminal in VSCode. Type `wsl make -j8 standard` and press Enter to compile the project using parallel jobs to increase compilation speed.
 
-   For Linux: Press `Ctrl + ~` to open a new terminal in VSCode. Type `make -j8 standard` and press Enter to compile the project using parallel jobs to increase compilation speed.
+   - For Linux: Press `Ctrl + ~` to open a new terminal in VSCode. Type `make -j8 standard` and press Enter to compile the project using parallel jobs to increase compilation speed.
 
 8. **Run the Game:** Install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
