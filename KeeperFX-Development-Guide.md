@@ -3,22 +3,26 @@
 1. **Install Visual Studio Code:** Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
 2. **Set Up Your WSL Environment:**
+
     For Windows: Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
 
     For Linux: You don't need any additional setup.
 
 3. **Install required tools:** 
+
    - For Windows: After rebooting, open the WSL terminal and install the necessary packages (make, unzip, gcc, g++, gcc-mingw-w64-i686, g++-mingw-w64-i686) using the command: `sudo apt install [package name]`. Download and install [MinGW](https://www.mingw-w64.org/downloads/).
 
    - For Linux: Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
 
 4. **Get the Source Code:** 
+
    - Clone the KeeperFX source code using the command: git clone https://github.com/dkfans/keeperfx.git. Clone the source to an SSD for fastest compilation.
    - For Windows: Windows users can alternatively use [Github Desktop](https://desktop.github.com/) for cloning.
 
 5. **Open the Project in VSCode:** Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you cloned the KeeperFX source code.
 
 6. **Compile the Project:** 
+
    - Press `Ctrl` + `~` to open the terminal in VSCode.
 
    - For Windows: Type `wsl make -j8 standard` and press Enter to compile the project.
