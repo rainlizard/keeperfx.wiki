@@ -2,7 +2,7 @@
 
 1. **Install Visual Studio Code:** Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
-2. **Set Up Your WSL Environment:**
+2. **Set Up Your WSL Environment (Windows Only):**
 
    - For Windows: Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
 
@@ -32,13 +32,13 @@
 
 8. **Run the Game:** The compiled files will be in the /bin/ folder, install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
-## Windows WSL:
+## Using the WSL filesystem (Windows Only)
 
-Read this section if you want your compile speeds to be twice as fast on Windows.
+If you're using Windows and want your compile speeds to be twice as fast, then follow these steps:
 
 1. **Install VSCode Extensions:** Install the `Remote - WSL` and `C/C++` extensions from the VSCode marketplace.
 
-2. **Get the Source Code in WSL Environment:** Clone the KeeperFX source code in your WSL environment using the command: `git clone https://github.com/dkfans/keeperfx.git`.
+2. **Get the Source Code in WSL Environment:** Clone the KeeperFX source code in your WSL environment using the command: `git clone https://github.com/dkfans/keeperfx.git`. Do not use Github Desktop for this step.
 
 3. **Open the Project in VSCode:** Open VSCode, press `F1`, type `Remote-WSL: Open Folder in WSL...` and select the KeeperFX folder that you've cloned in your WSL environment.
 
