@@ -14,7 +14,7 @@
 
 5. **Get the Source Code:** 
 
-   - For Windows: Download and install Github Desktop, or use the command line, to clone the KeeperFX source code from the repository on Github.
+   - For Windows: Download and install [Github Desktop](https://desktop.github.com/), or use the command line, to clone the KeeperFX source code from the repository on Github.
 
    - For Linux: Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git`
 
