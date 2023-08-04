@@ -28,6 +28,8 @@
 
 **Windows WSL and Automation:**
 
+If you want your compile speeds to be twice as fast, read this section.
+
 1. **Install VSCode Extensions:** Install the `Remote - WSL` and `C/C++` extensions from the VSCode marketplace.
 
 2. **Get the Source Code in WSL Environment:** Clone the KeeperFX source code in your WSL environment using the command: `git clone https://github.com/dkfans/keeperfx.git`.
