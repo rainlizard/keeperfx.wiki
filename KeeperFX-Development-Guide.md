@@ -18,6 +18,7 @@
 
    - Open a terminal or command prompt and clone the KeeperFX source code using the command:
       ```
+      cd /home/username/
       git clone https://github.com/dkfans/keeperfx.git
       ```
       Clone to an SSD for fastest compilation.
