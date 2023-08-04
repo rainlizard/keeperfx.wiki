@@ -16,7 +16,7 @@
 
 4. **Get the Source Code:** 
 
-   - Clone the KeeperFX source code using the command: git clone https://github.com/dkfans/keeperfx.git. Clone to an SSD for fastest compilation.
+   - Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git` Clone to an SSD for fastest compilation.
 
    - For Windows: Windows users can alternatively use [Github Desktop](https://desktop.github.com/) for cloning.
 
