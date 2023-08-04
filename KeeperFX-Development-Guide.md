@@ -20,7 +20,7 @@
 
    Clone the source to an SSD for fastest compilation.
 
-6. **Open the Project in VSCode:** Open Visual Studio Code, click on File > Open Folder, and navigate to the directory where you downloaded or cloned the KeeperFX source code.
+6. **Open the Project in VSCode:** Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you downloaded or cloned the KeeperFX source code.
 
 7. **Compile the Project:** 
 
