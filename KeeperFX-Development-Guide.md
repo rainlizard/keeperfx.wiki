@@ -6,7 +6,7 @@
 
    - For Windows: Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
 
-   - For Linux: You don't need any additional setup.
+   - For Linux: You can skip this step.
 
 3. **Install required tools:** 
 
