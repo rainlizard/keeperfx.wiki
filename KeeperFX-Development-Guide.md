@@ -4,21 +4,21 @@
 
 2. **Set Up Your WSL Environment:**
 
-   - For Windows: Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
+   - (Windows) Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
 
-   - For Linux: You can skip this step.
+   - (Linux) You can skip this step.
 
 3. **Install required tools:** 
 
-   - For Windows: After rebooting, open the WSL terminal and install the necessary packages (make, unzip, gcc, g++, gcc-mingw-w64-i686, g++-mingw-w64-i686) using the command: `sudo apt install [package name]`. Download and install [MinGW](https://www.mingw-w64.org/downloads/).
+   - (Windows) After rebooting, open the WSL terminal and install the necessary packages (make, unzip, gcc, g++, gcc-mingw-w64-i686, g++-mingw-w64-i686) using the command: `sudo apt install [package name]`. Download and install [MinGW](https://www.mingw-w64.org/downloads/).
 
-   - For Linux: Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
+   - (Linux) Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
 
 4. **Get the Source Code:** 
 
    - Clone the KeeperFX source code using the command: `git clone https://github.com/dkfans/keeperfx.git` Clone to an SSD for fastest compilation.
 
-   - For Windows: Windows users can alternatively use [Github Desktop](https://desktop.github.com/) for cloning.
+   - (Windows) Windows users can alternatively use [Github Desktop](https://desktop.github.com/) for cloning.
 
 5. **Open the Project in VSCode:** Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you cloned the KeeperFX source code.
 
@@ -26,13 +26,13 @@
 
    - Press `Ctrl` + `~` to open the terminal in VSCode.
 
-   - For Windows: Type `wsl make -j8 standard` and press Enter to compile the project.
+   - (Windows) Enter WSL mode by typing `wsl` into VSCode's terminal.
 
-   - For Linux: Type `make -j8 standard` and press Enter to compile the project.
+   - Type `make -j8 standard` to compile the project. The compiled files will be outputted to the /bin/ subfolder of where you cloned the keeperfx source.
 
 8. **Run the Game:** The compiled files will be in the /bin/ folder, install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
-## Using the faster WSL filesystem (Windows Only)
+## Using the faster WSL filesystem (Windows)
 
 If you're on Windows and want your compile speeds to be twice as fast, then follow these steps:
 
