@@ -52,8 +52,7 @@ If you're using Windows and want your compile speeds to be twice as fast, then f
 
 ## Automation
 
-
-
+1. In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
 
 ## Debugging
 
