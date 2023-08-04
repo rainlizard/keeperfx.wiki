@@ -2,7 +2,7 @@
 
 1. **Install Visual Studio Code:** Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
-2. **Set Up Your WSL Environment (Windows Only):**
+2. **Set Up Your WSL Environment:**
 
    - For Windows: Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
 
