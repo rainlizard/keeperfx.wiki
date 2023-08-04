@@ -38,7 +38,7 @@
 
 ## Using the faster WSL filesystem (Windows)
 
-If you're on Windows and want your compile speeds to be twice as fast, then follow these steps:
+If you're on Windows and want your compile speeds to be twice as fast, then follow these steps. The source code needs to be in the WSL directory if you want fast compiles.
 
 1. **Install VSCode Extensions:** Install the `Remote - WSL` and `C/C++` extensions from the VSCode marketplace.
 
