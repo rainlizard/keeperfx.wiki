@@ -29,7 +29,7 @@
       * Use a typical directory such as `C:\games\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
       * Alternatively, install the source code to the special `\\WSL$` directory for fastest compile times. To do this, access a WSL terminal _(see step 2)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
-   - (Linux) Navigate directory to where you want to install the source code to, such as:
+   - (Linux/WSL) Navigate directory to where you want to install the source code to, such as:
       ```
       cd /home/username/
       ```
