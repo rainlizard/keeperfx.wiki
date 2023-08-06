@@ -41,24 +41,6 @@
 
 8. **Run the Game:** The compiled files will be in the /bin/ folder, install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
-## Using the faster WSL filesystem (Windows)
-
-If you're on Windows and want your compile speeds to be twice as fast, then follow these steps. The source code needs to be in the WSL directory if you want fast compiles.
-
-1. **Install VSCode Extensions:** Install the `Remote - WSL` and `C/C++` extensions from the VSCode marketplace.
-
-2. **Get the Source Code in WSL Environment:** Clone the KeeperFX source code in your WSL environment using the command: `git clone https://github.com/dkfans/keeperfx.git` Do not use Github Desktop for this step.
-
-3. **Open the Project in VSCode:** Open VSCode, press `F1`, type `Remote-WSL: Open Folder in WSL...` and select the KeeperFX folder that you've cloned in your WSL environment.
-
-4. **Create a CopyAndLaunch.sh Script:** Create a bash script with the given code, replacing the `game_dir` and `source_code_dir` variables with your own paths.
-
-5. **Compile the Project:** In your VSCode terminal, navigate to the directory of the source code and run `make -j8 standard`
-
-6. **Run the Script:** After successful compilation, run the bash script created in step 4. This will close any previous DK processes, copy the new binaries to your game directory, launch the game with gdb, and output the game log to VSCode.
-
-7. **Run the Game:** Install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
-
 ## Automation
 
 1. In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
@@ -67,4 +49,4 @@ If you're on Windows and want your compile speeds to be twice as fast, then foll
 
 Who knows.
 
-**Note:** Remember to install the KeeperFX source code to an SSD for faster compilation. Also, subsequent compiles will be much faster due to caching. However, if you alter certain files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
+**Note:** Subsequent compiles will be much faster due to caching. However, if you alter certain files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
