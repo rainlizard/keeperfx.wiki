@@ -1,6 +1,6 @@
 ## Step-by-step development guide for KeeperFX
 
-### 1. Install KeeperFX alpha
+### 1. Install KeeperFX Alpha
    - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX when developing, or issues could pop up.
 
 ### 2. Install Visual Studio Code
@@ -15,7 +15,7 @@
 
       - **How to Use WSL**: Open your Start Menu, type `WSL` and click "WSL". Or alternatively, open a terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. WSL allows you to run Linux commands on Windows.
 
-### 4. Install required packages
+### 4. Install Required Packages
 
    - Open a WSL terminal or Linux terminal and use these commands:
       ```
