@@ -49,9 +49,9 @@
 
    - Press `Ctrl` + `~` to open the terminal in VSCode.
 
-   - (Windows) Enter WSL mode by typing `wsl` into VSCode's terminal.
-
    - Type `make -j8 standard` to compile the project. The compiled files will be outputted to the /bin/ subfolder of your keeperfx source.
+
+   - (Windows) If you are not in VSCode's WSL mode, then you'll need to prefix the command with "wsl" like so: `wsl make -j8 standard`
 
 ### 7. Run the Game
 
