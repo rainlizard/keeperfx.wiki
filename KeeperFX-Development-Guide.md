@@ -46,7 +46,7 @@
 
 ### 6. Open the Project in VSCode
 
-   - Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you cloned the KeeperFX source code. Windows users may want to install the VSCode WSL extension to navigate through the WSL directory.
+   - Open Visual Studio Code, click on File -> Open Folder, and select the directory where you cloned the KeeperFX source code. Windows users may want to install the VSCode WSL extension to navigate through the WSL directory.
 
 ### 7. Compile the Project
 
