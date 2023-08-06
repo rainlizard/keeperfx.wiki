@@ -1,4 +1,4 @@
-## Development basics
+## Step-by-step development guide for KeeperFX
 
 ### 1. Install Visual Studio Code
 
