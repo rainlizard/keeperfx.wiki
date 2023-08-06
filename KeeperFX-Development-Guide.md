@@ -1,4 +1,4 @@
-## Compile the game on Windows or Linux
+## How to compile
 
 ### 1. Install Visual Studio Code
 
