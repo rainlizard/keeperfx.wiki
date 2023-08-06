@@ -17,7 +17,7 @@
 
 ### 4. Install required packages
 
-   - Open a WSL terminal or Linux terminal use these commands:
+   - Open a WSL terminal or Linux terminal and use these commands:
       ```
       sudo apt update
       sudo apt install make
