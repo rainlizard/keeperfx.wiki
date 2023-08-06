@@ -15,14 +15,18 @@
    - (Linux) Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
 
 4. **Get the Source Code:** 
-
+   - (Windows) You have two options for the directory you clone the source code to on Windows:
+      * Use the `\\WSL$` directory for fastest compile times. In a command prompt
+      * Or use a typical directory such as `C:\games\keeperfx\`. This will result in slower compile times. Download and install [Github Desktop](https://desktop.github.com/) for easy cloning, or use a command prompt.
+git clone https://github.com/dkfans/keeperfx.git
    - Open a terminal or command prompt and clone the KeeperFX source code using the command:
       ```
       cd /home/username/
       git clone https://github.com/dkfans/keeperfx.git
       ```
       Clone to an SSD for fastest compilation.
-   - (Windows) Windows users can alternatively use [Github Desktop](https://desktop.github.com/) for cloning.
+    
+   - (Linux)
 
 5. **Open the Project in VSCode:** Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you cloned the KeeperFX source code.
 
