@@ -1,10 +1,12 @@
-## Basics
+## Compile the game on Windows or Linux
 
 ### 1. Install Visual Studio Code
 
    - Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
 ### 2. Set Up Your WSL Environment
+
+   - (Linux) You can skip this step
 
    - (Windows) Open your Start Menu, type `PowerShell` and click "Windows PowerShell". Type `wsl --install` into the Powershell window to install WSL, then reboot your PC.
 
