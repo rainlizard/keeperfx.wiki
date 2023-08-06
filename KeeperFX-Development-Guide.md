@@ -1,4 +1,4 @@
-## How to compile
+## Basics
 
 ### 1. Install Visual Studio Code
 
