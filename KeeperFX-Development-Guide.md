@@ -7,10 +7,11 @@
 ### 2. Set Up Your WSL Environment
 
    - (Windows) Open your Start Menu, type `PowerShell` and click "Windows PowerShell". Type `wsl --install` into the Powershell window to install WSL, then reboot your PC.
+
       - **How to Use WSL**: Open your Start Menu, type `WSL` and click "WSL". Or alternatively, open a terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. WSL allows you to run Linux commands on Windows.
 
 ### 3. Install required packages
-   - In a WSL terminal or Linux terminal use these commands:
+   - Open a WSL terminal or Linux terminal use these commands:
       ```
       sudo apt update
       sudo apt install make
