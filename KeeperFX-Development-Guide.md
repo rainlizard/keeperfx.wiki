@@ -1,4 +1,4 @@
-## Basics
+## Development basics
 
 ### 1. Install Visual Studio Code
 
