@@ -15,11 +15,11 @@
    - (Linux) Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
 
 4. **Get the Source Code:** 
-   - (Windows) You have two options for the directory you clone the source code to on Windows:
+   - (Windows) You have two options for the directory you clone the source code to:
       * Use a typical directory such as `C:\games\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
-      * Alternatively, use the `\\WSL$` directory for fastest compile times. To do this you need to access WSL through a command prompt. Then follow the Linux steps below to git clone it.
+      * Alternatively, use the Windows `\\WSL$` directory for fastest compile times. To do this, open the terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal (or a command prompt). WSL allows you to run Linux commands so next you can follow the Linux steps below to git clone it:
 
-   - (Linux) Open a terminal and switch directory to where you want to install the source code to, such as:
+   - (Linux) Navigate directory to where you want to install the source code to, such as:
       ```
       cd /home/username/
       ```
