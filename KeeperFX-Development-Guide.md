@@ -52,13 +52,13 @@
 
    - Press `Ctrl` + `~` to open the terminal in VSCode.
 
-   - Type `make -j8 standard` to compile the project. The compiled files will be outputted to the /bin/ subfolder of your keeperfx source.
+   - Type `make -j8 standard` to compile the project. The compiled files will be outputted to the /bin/ subfolder of your keeperfx source directory.
 
    - (Windows) If you are not in VSCode's WSL mode, then you'll need to prefix the command with "wsl" like so: `wsl make -j8 standard`
 
 ### 8. Run the Game
 
-   - The compiled files will be in the /bin/ folder, replace the original KeeperFX executable with the one you just compiled. You can now run the game.
+   - Once the compilation is done, the compiled files will be in the /bin/ subfolder. Copy-paste them into the KeeperFX directory, overwriting the originals. You can now run the game.
 
 ## Automation
 
