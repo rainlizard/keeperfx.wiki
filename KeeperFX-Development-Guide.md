@@ -1,6 +1,7 @@
 ## Basics
 
-1. **Install Visual Studio Code:** Download and install [Visual Studio Code](https://code.visualstudio.com/).
+1. **Install Visual Studio Code:**
+   - Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
 2. **Set Up Your WSL Environment:**
 
