@@ -4,20 +4,25 @@
 
 2. **Set Up Your WSL Environment:**
 
-   - (Windows) Install Windows Subsystem for Linux (WSL) by opening PowerShell as an admin, typing wsl --install, and rebooting your PC. Microsoft's official guide? Reset your WSL if necessary and reinstall it from the Microsoft Store.
+   - (Windows) Install WSL by opening PowerShell as an admin, typing `wsl --install`, and rebooting your PC.
+      - **How to Use WSL**: Open a terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. Or type `wsl` into a command prompt. Or search for `WSL.exe` in the Start Menu. WSL allows you to run Linux commands on Windows.
 
-   - (Linux) You can skip this step.
-
-3. **Install required tools:** 
-
-   - (Windows) After rebooting, open the WSL terminal and install the necessary packages (make, unzip, gcc, g++, gcc-mingw-w64-i686, g++-mingw-w64-i686) using the command: `sudo apt install [package name]`. Download and install [MinGW](https://www.mingw-w64.org/downloads/).
-
-   - (Linux) Install the necessary packages (make, unzip, gcc, g++) using the command: `sudo apt install [package name]`.
+3. **Install required packages:** 
+   - In a WSL terminal or Linux terminal use these commands:
+   ```
+   sudo apt update
+   sudo apt install make
+   sudo apt install unzip
+   sudo apt install gcc
+   sudo apt install g++
+   sudo apt install gcc-mingw-w64-i686
+   sudo apt install g++-mingw-w64-i686
+   ```
 
 4. **Get the Source Code:** 
-   - (Windows) You have two options for the directory you clone the source code to:
+   - (Windows) You have two options for the directory you can clone the source code to:
       * Use a typical directory such as `C:\games\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
-      * Alternatively, use the Windows `\\WSL$` directory for fastest compile times. To do this, open the terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal (or a command prompt, or search for `WSL.exe` in the Start Menu). WSL allows you to run Linux commands so then follow the Linux steps below to git clone it.
+      * Alternatively, install the source code to the special `\\WSL$` directory, for fastest compile times. To do this, access a WSL terminal _(see step 2)_ then follow the Linux steps below to git clone it.
 
    - (Linux) Navigate directory to where you want to install the source code to, such as:
       ```
