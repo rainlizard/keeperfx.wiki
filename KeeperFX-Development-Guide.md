@@ -1,7 +1,7 @@
 ## Step-by-step development guide for KeeperFX
 
 ### 1. Install KeeperFX Alpha
-   - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX when developing, or issues could pop up.
+   - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX when developing, or issues could crop up.
 
 ### 2. Install Visual Studio Code
 
