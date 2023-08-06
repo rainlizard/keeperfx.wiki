@@ -1,10 +1,13 @@
 ## Step-by-step development guide for KeeperFX
 
-### 1. Install Visual Studio Code
+### 1. Install KeeperFX alpha
+   - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX when developing, or issues could pop up.
+
+### 2. Install Visual Studio Code
 
    - Download and install [Visual Studio Code](https://code.visualstudio.com/). This code editor is compatible with both Windows and Linux.
 
-### 2. Set Up Your WSL Environment
+### 3. Set Up Your WSL Environment
 
    - (Linux) Linux users can skip this step.
 
@@ -12,7 +15,7 @@
 
       - **How to Use WSL**: Open your Start Menu, type `WSL` and click "WSL". Or alternatively, open a terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. WSL allows you to run Linux commands on Windows.
 
-### 3. Install required packages
+### 4. Install required packages
 
    - Open a WSL terminal or Linux terminal use these commands:
       ```
@@ -25,11 +28,11 @@
       sudo apt install g++-mingw-w64-i686
       ```
 
-### 4. Get the Source Code
+### 5. Get the Source Code
 
    - (Windows) You have two options for the directory you can clone the source code to:
       * Use a typical directory such as `C:\games\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
-      * Alternatively, install the source code to the special `\\WSL$` directory for fastest compile times. To do this, access a WSL terminal _(see step 2)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
+      * Alternatively, install the source code to the special `\\WSL$` directory for fastest compile times. To do this, access a WSL terminal _(see step 3)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
    - (Linux/WSL) Navigate directory to where you want to install the source code to, such as:
       ```
@@ -41,11 +44,11 @@
       ```
       Clone to an SSD rather than a HDD for fastest compilation.
 
-### 5. Open the Project in VSCode
+### 6. Open the Project in VSCode
 
    - Open Visual Studio Code, click on File -> Open Folder, and navigate to the directory where you cloned the KeeperFX source code. Windows users may want to install the VSCode WSL extension to navigate through the WSL directory.
 
-### 6. Compile the Project
+### 7. Compile the Project
 
    - Press `Ctrl` + `~` to open the terminal in VSCode.
 
@@ -53,9 +56,9 @@
 
    - (Windows) If you are not in VSCode's WSL mode, then you'll need to prefix the command with "wsl" like so: `wsl make -j8 standard`
 
-### 7. Run the Game
+### 8. Run the Game
 
-   - The compiled files will be in the /bin/ folder, install the latest alpha version of the game and replace the original KeeperFX executable with the one you just compiled. You can now run the game.
+   - The compiled files will be in the /bin/ folder, replace the original KeeperFX executable with the one you just compiled. You can now run the game.
 
 ## Automation
 
