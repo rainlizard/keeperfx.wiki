@@ -72,3 +72,5 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 
 - (Windows) If you mess something up and want to reinstall WSL: Open PowerShell, type `wsl --list` to list all installed distributions. To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
 When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
+
+- If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
