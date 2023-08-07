@@ -1,5 +1,5 @@
 ### 1. Install KeeperFX Alpha
-   - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX while testing your compiled binary, otherwise issues could arise.
+   - Download and install the [latest released alpha](https://keeperfx.net/downloads) version. It's important that you are on the latest version of KeeperFX while testing your compiled binary, otherwise issues could arise.
 
 ### 2. Install Visual Studio Code
 
