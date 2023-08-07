@@ -66,7 +66,9 @@
 
 Manually typing out _make_ commands and copy-pasting files can be tiresome. Here's some tips to automate that process.
 
-- In VSCode you can press `Ctrl`+`Shift`+`B` to run the automatic 'Compile' task that comes set up with KeeperFX. There's also a "Clean" task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`), or just type `make clean` into the terminal. In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks.
+- In VSCode you can press `Ctrl`+`Shift`+`B` to run the automatic 'Compile' task that comes set up with KeeperFX. There's also a "Clean" task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
+
+
 
 If on Windows you've got your game directory installed in a Windows directory (c:)
 
