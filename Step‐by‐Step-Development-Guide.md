@@ -66,12 +66,12 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 
 - In VSCode you can press `Ctrl`+`Shift`+`B` to run the automatic 'Compile' task that comes set up with KeeperFX. There's also a "Clean" task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
 
-- (Windows) If you mess something up and want to reinstall WSL: Open PowerShell, type `wsl --list` to list all installed distributions. To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
-When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
-
 - In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
 
 - Subsequent compiles will be much faster due to caching. However, if you alter certain files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
+
+- (Windows) If you mess something up and want to reinstall WSL: Open PowerShell, type `wsl --list` to list all installed distributions. To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
+When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
 
 ## Debugging
 
