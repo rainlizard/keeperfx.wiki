@@ -71,9 +71,6 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 - (Windows) If you mess something up and want to reinstall WSL: Open PowerShell, type `wsl --list` to list all installed distributions. To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
 When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
 
-If on Windows you've got your game directory installed in a Windows directory (c:)
-
-
 - In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
 
 ## Debugging
