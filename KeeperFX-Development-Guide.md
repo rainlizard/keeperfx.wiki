@@ -14,6 +14,7 @@
    - (Windows) Open your Start Menu, type `PowerShell` and click "Windows PowerShell". Type `wsl --install` into the Powershell window to install WSL, then reboot your PC.
 
       - **How to Use WSL**: Open your Start Menu, type `WSL` and click "WSL". Or alternatively, open a terminal in Visual Studio Code by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. WSL allows you to run Linux commands on Windows.
+      - **VSCode Extension**: Open VSCode, click the extensions tab, search for "WSL" and install the extension. Click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL mode.
 
 ### 4. Install Required Packages
 
