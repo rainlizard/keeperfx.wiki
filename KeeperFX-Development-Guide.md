@@ -1,7 +1,7 @@
 ## Step-by-step development guide for KeeperFX
 
 ### 1. Install KeeperFX Alpha
-   - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX when developing, or issues could pop up.
+   - Download and install [the latest released alpha version](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX while testing your compiled binary, otherwise issues could pop up.
 
 ### 2. Install Visual Studio Code
 
@@ -32,8 +32,8 @@
 ### 5. Get the Source Code
 
    - (Windows) You have two options for the directory you can clone the source code to:
-      * Use a typical directory such as `C:\games\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
-      * Alternatively, install the source code to the special `\\WSL$` directory for fastest compile times. To do this, open a WSL terminal _(see step 3)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
+      - Use a typical Windows directory such as `C:\Github\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
+      - Alternatively, install the source code to the special `\\WSL$` directory for fastest compile times. To do this, open a WSL terminal _(see step 3)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
    - (Linux/WSL) Navigate the directory to where you want to install the source code to, such as:
       ```
@@ -53,8 +53,7 @@
 
    - Press `Ctrl` + `~` to open the terminal in VSCode.
 
-   - Type `make -j8 standard` to begin compiling the project.
-
+   - Type `make standard` to begin compiling the project, or type `make -j8 standard` for a faster compile.
    - Once the compilation is done, the compiled files will be in the /bin/ subfolder of your keeperfx source directory.
 
    - (Windows) If you are not in VSCode's WSL mode, then you'll need to prefix the command with "wsl" like so: `wsl make -j8 standard`
@@ -63,9 +62,16 @@
 
    - Navigate to the /bin/ subfolder and copy-paste those files into the KeeperFX directory, replacing the originals. You can now run the game.
 
-## Automation
+## Extra Automation
 
-1. In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
+Manually typing out _make_ commands and copy-pasting files can be tiresome. Here's some tips to automate that process.
+
+- In VSCode you can press `Ctrl`+`Shift`+`B` to run the automatic 'Compile' task that comes set up with KeeperFX. There's also a "Clean" task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`), or just type `make clean` into the terminal. In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks.
+
+If on Windows you've got your game directory installed in a Windows directory (c:)
+
+
+- In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
 
 ## Debugging
 
