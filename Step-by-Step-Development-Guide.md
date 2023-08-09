@@ -11,7 +11,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
    - (Linux) Linux users can skip this step.
 
-   - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install -d Ubuntu` into a command prompt.
+   - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install` into a command prompt.
 
       - **How to run WSL**: Open your Start Menu, type `WSL` and click "WSL". Or type `wsl` into a command prompt. You can also put VSCode in WSL Mode, more on that later.
 
@@ -66,9 +66,10 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
 - Subsequent compiles will be much faster due to caching. However, if you alter header files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
 
-- (Windows) If you have compilation issues, there is a very good chance you can solve it by reinstalling WSL and starting over:
+- (Windows) If you have compilation issues, there is a very good chance you can resolve it by reinstalling WSL and starting over.
    - Open a command prompt and type `wsl --list` to list all installed distributions.
-   - To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
-   - To reinstall you'll need to type: `wsl --install -d Ubuntu`
+   - Uninstall the distribution with the command: `wsl --unregister distroName` (replace 'distroName' with the name of the distribution you listed with `wsl --list`).
+   - Set your default WSL version to WSL2 for fast compile speeds: `wsl --set-default-version 2`
+   - Then install with: `wsl --install -d Ubuntu`
 
 If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
