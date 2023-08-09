@@ -66,7 +66,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
 - Subsequent compiles will be much faster due to caching. However, if you alter header files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
 
-- (Windows) If you have compilation issues, there is a very good chance you can resolve it by reinstalling WSL and starting over.
+- (Windows) If you have compilation issues, there is a very good chance you can resolve it by reinstalling WSL and starting over:
    - Open a command prompt and type `wsl --list` to list all installed distributions.
    - Uninstall the distribution with the command: `wsl --unregister distroName` (replace 'distroName' with the name of the distribution you listed).
    - Set your default WSL version to WSL2 for fast compile speeds: `wsl --set-default-version 2`
