@@ -13,7 +13,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
    - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install -d Ubuntu` into a command prompt.
 
-      - **How to run WSL**: Open your Start Menu, type `WSL` and click "WSL". Or type `wsl` into a command prompt. You can also put VSCode in WSL mode, more on that later.
+      - **How to run WSL**: Open your Start Menu, type `WSL` and click "WSL". Or type `wsl` into a command prompt. You can also put VSCode in WSL Mode, more on that later.
 
 ### 4. Install Required Packages
 
@@ -38,7 +38,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
 ### 6. Open the Project in VSCode
 
-   - (Windows) Put VSCode in WSL Mode first before opening the project. Open the `Extensions` tab, search for "WSL" and install the extension. Then click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL mode.
+   - (Windows) Put VSCode in WSL Mode first before opening the project. Open the `Extensions` tab, search for "WSL" and install the extension. Then click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL Mode.
 
    - Click on `File -> Open Folder`, and select the `keeperfx` directory you created when you cloned the KeeperFX source code.
 
@@ -48,7 +48,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
    - Type `make standard` to begin compiling the project, or type `make -j8 standard` for a faster compile.
    - Once the compilation is done, the compiled files can be found in the `/bin/` subfolder of your keeperfx source directory.
    - You can access the `/bin/` subfolder from the `Explorer` tab of VSCode, look for the `/bin/` directory, right click on it and click "Reveal in Explorer" to see the real files.
-   - (Windows) Before attempting to compile be sure you are in WSL mode first. _(see step 6)_
+   - (Windows) Before attempting to compile be sure you are in WSL Mode first. _(see step 6)_
 
 ### 8. Run the Game
 
