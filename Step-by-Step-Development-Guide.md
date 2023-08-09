@@ -7,11 +7,13 @@
 
 ### 3. Set Up Your WSL Environment
 
+WSL allows you to run Linux commands on Windows, it's essential for compiling KeeperFX on Windows.
+
    - (Linux) Linux users can skip this step.
 
    - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install` into a command prompt.
 
-      - **How to Use WSL**: Open your Start Menu, type `WSL` and click "WSL". Or alternatively, open a terminal in VSCode by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. WSL allows you to run Linux commands on Windows.
+      - **How to run WSL**: Open your Start Menu, type `WSL` and click "WSL". Or type `wsl` into a command prompt. You can also put VSCode in WSL mode, more on that later.
 
 ### 4. Install Required Packages
 
@@ -23,7 +25,7 @@
 
 ### 5. Get the Source Code
 
-   - (Windows) Install the source code to the special `\\WSL$` directory for fastest compile times. To do this, open a WSL terminal _(see step 3)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
+   - (Windows) Open a WSL terminal _(see step 3)_ then follow the steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
    - (Linux/WSL) Navigate the directory to where you want to install the source code to, such as your home folder:
       ```
@@ -67,5 +69,3 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
 
 - If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
-
-- (Windows) You can also use a typical Windows directory such as `C:\Github\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
