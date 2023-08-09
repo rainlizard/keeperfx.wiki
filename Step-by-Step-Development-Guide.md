@@ -11,7 +11,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
    - (Linux) Linux users can skip this step.
 
-   - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install` into a command prompt.
+   - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install -d Ubuntu` into a command prompt.
 
       - **How to run WSL**: Open your Start Menu, type `WSL` and click "WSL". Or type `wsl` into a command prompt. You can also put VSCode in WSL mode, more on that later.
 
@@ -66,6 +66,6 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 - Subsequent compiles will be much faster due to caching. However, if you alter certain files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
 
 - (Windows) If you mess something up and want to reinstall WSL: Open a command prompt, type `wsl --list` to list all installed distributions. To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
-When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
+To reinstall you'll need to type: `wsl --install -d Ubuntu`
 
 - If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
