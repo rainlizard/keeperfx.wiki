@@ -53,7 +53,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
 ### 8. Run the Game
 
-   - Navigate to the /bin/ subfolder and copy-paste those files into the KeeperFX directory, replacing the originals. You can now run the game.
+   - Navigate to the `/bin/` subfolder and copy-paste those files into the KeeperFX directory, replacing the originals. You can now run the game.
 
 ## Extra
 
