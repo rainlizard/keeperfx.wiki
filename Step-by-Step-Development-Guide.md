@@ -65,7 +65,7 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 
 - Subsequent compiles will be much faster due to caching. However, if you alter certain files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
 
-- (Windows) If you mess something up and want to reinstall WSL:
+- (Windows) If you have compilation issues, there is a high chance you can solve it by reinstalling WSL and starting over:
    - Open a command prompt and type `wsl --list` to list all installed distributions.
    - To uninstall a distribution, use the following command: `wsl --unregister distroName` (replace 'distroName' with the name of the distro you listed with `wsl --list`).
    - To reinstall you'll need to type: `wsl --install -d Ubuntu`
