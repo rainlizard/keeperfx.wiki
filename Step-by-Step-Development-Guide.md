@@ -35,7 +35,6 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
       ```
       git clone --recursive https://github.com/dkfans/keeperfx.git
       ```
-      Clone to an SSD rather than a HDD for fastest compilation.
 
 ### 6. Open the Project in VSCode
 
