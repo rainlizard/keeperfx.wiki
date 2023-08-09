@@ -27,7 +27,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
    - (Windows) Open a WSL terminal _(see step 3)_ then follow the steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
-   - (Linux/WSL) Navigate the directory to where you want to install the source code to, such as your home folder:
+   - Navigate the directory to where you want to install the source code to, such as your home folder:
       ```
       cd ~
       ```
