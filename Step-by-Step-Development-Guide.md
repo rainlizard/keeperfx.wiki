@@ -69,7 +69,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 - (Windows) If you have compilation issues, there is a very good chance you can resolve it by reinstalling WSL and starting over:
    - Open a command prompt and type `wsl --list` to list all installed distributions.
    - Uninstall the distribution with the command: `wsl --unregister distroName` (replace 'distroName' with the name of the distribution you listed).
-   - Make the installation use WSL2 instead of WSL1 for fast compile speeds: `wsl --set-default-version 2`
+   - Make the installation use WSL2 instead of WSL1: `wsl --set-default-version 2` (faster compile speeds)
    - Then install with: `wsl --install -d Ubuntu`
 
 If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
