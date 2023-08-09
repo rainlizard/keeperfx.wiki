@@ -64,7 +64,7 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
 
 - In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
 
-- Subsequent compiles will be much faster due to caching. However, if you alter header files in the source code, you may need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
+- Subsequent compiles will be much faster due to caching. However, if you alter any header files in the source code, you will need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
 
 - (Windows) If you have compilation issues, there is a very good chance you can resolve it by reinstalling WSL and starting over:
    - Open a command prompt and type `wsl --list` to list all installed distributions.
