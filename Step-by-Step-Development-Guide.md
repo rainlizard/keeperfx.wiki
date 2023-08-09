@@ -1,5 +1,5 @@
 ### 1. Install KeeperFX Alpha
-   - Download and install the [latest released alpha](https://keeperfx.net/downloads) version. It's important that you are on the latest version of KeeperFX while testing your compiled binary, otherwise issues could arise.
+   - Download and install the [latest alpha patch](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX while running your compiled binary, otherwise issues could arise.
 
 ### 2. Install Visual Studio Code
 
@@ -12,7 +12,6 @@
    - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install` into a command prompt.
 
       - **How to Use WSL**: Open your Start Menu, type `WSL` and click "WSL". Or alternatively, open a terminal in VSCode by pressing `Ctrl` + `~`, then type `wsl` into VSCode's terminal. WSL allows you to run Linux commands on Windows.
-      - **VSCode Extension**: Open VSCode, click the extensions tab, search for "WSL" and install the extension. Click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL mode.
 
 ### 4. Install Required Packages
 
@@ -39,6 +38,7 @@
       Clone to an SSD rather than a HDD for fastest compilation.
 
 ### 6. Open the Project in VSCode
+   - **VSCode Extension**: Open VSCode, click the extensions tab, search for "WSL" and install the extension. Click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL mode.
 
    - Open VSCode, click on `File -> Open Folder`, and select the directory where you cloned the KeeperFX source code. Windows users may want to install the VSCode WSL extension to navigate through the WSL directory.
 
