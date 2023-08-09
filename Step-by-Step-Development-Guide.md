@@ -23,9 +23,7 @@
 
 ### 5. Get the Source Code
 
-   - (Windows) You have two options for the directory you can clone the source code to:
-      - Use a typical Windows directory such as `C:\Github\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
-      - Alternatively, install the source code to the special `\\WSL$` directory for fastest compile times. To do this, open a WSL terminal _(see step 3)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
+   - (Windows) Install the source code to the special `\\WSL$` directory for fastest compile times. To do this, open a WSL terminal _(see step 3)_ then follow the Linux steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
    - (Linux/WSL) Navigate the directory to where you want to install the source code to, such as your home folder:
       ```
@@ -69,3 +67,5 @@ Manually typing out _make_ commands and copy-pasting files can be tiresome. Here
 When reinstalling if `wsl --install` doesn't work then try `wsl --install -d Ubuntu`
 
 - If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
+
+- (Windows) You can also use a typical Windows directory such as `C:\Github\keeperfx\`, however this will result in much slower compile times. You can download and install [Github Desktop](https://desktop.github.com/) for easy cloning.
