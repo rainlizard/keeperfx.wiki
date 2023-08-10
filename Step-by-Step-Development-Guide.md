@@ -9,8 +9,8 @@
 
 WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX on Windows.
 
-   - **(For Linux Users)** Skip this step.
-   - **(For Windows Users)**
+   - **(Linux Users)** Skip this step.
+   - **(Windows Users)**
       - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and enter `wsl --install`
       - To launch WSL: either search for WSL in the Start Menu or type `wsl` into a command prompt. Within VSCode, you can activate WSL Mode (more on this in _step 6_)
 
@@ -32,10 +32,10 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       ```
       git clone --recursive https://github.com/dkfans/keeperfx.git
       ```
-   - **(For Windows users)** Do not use a normal command prompt for git clone, this must be done inside a WSL terminal so that it's installed inside the WSL directory.
+   - **(Windows users)** Do not use a normal command prompt for git clone, this must be done inside a WSL terminal so that it's installed inside the WSL directory.
 
 ### 6. Open the Project in VSCode
-   - **(For Windows Users)** Put VSCode in WSL Mode first before opening the project:
+   - **(Windows Users)** Put VSCode in WSL Mode first before opening the project:
       - Open the Extensions tab.
       - Search for and install the "WSL" extension.
       - Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
@@ -43,23 +43,18 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 
 ### 7. Compile
    - Press `Ctrl` + `~` to open the terminal in VSCode.
-   - Type `make standard` to begin compiling the project, or type `make -j8 standard` for a faster compile.
-   - Once the compilation is done, the compiled files can be found in the `/bin/` subfolder of your keeperfx source directory.
-   - (Windows) Before attempting to compile be sure you are in WSL Mode first. _(see step 6)_
-
-    Ensure you're in WSL Mode (Windows users).
-    Compile using: make standard or for a faster compile, make -j8 standard.
-    The resulting files are located in the /bin/ directory of your keeperfx folder.
+   - Type `make standard` to begin compiling the project, or `make -j8 standard` for a faster compile.
+   - After the files are compiled, you'll find them in the `/bin/` subfolder of your source code.
+   - (Windows users) If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
 ### 8. Copy the Compiled Files to Your Game Directory
-   - You must now copy-paste the compiled files from the `/bin/` folder into your Dungeon Keeper game directory, replacing the originals. Be sure to only copy those files and not cut/move them out of the `/bin/` folder, because leaving copies in there will allow for faster subsequent compiling.
-   - To view the compiled files in your operating system, go to the `Explorer` tab of VSCode and look for the `/bin/` directory, then right click on it and click "Reveal in Explorer" to see the real files.
-
-   - Alternatively, you can use commands from the VSCode terminal, for example:
+   - Copy (don't cut) and paste the compiled files from `/bin/` to your game directory, replacing the originals. Leaving copies inside your `/bin/` folder allows for faster subsequent compiling.
+   - In VSCode's 'Explorer' tab, locate the `/bin/` directory, right-click on it and choose "Reveal in Explorer" to view the compiled files in your system.
+   - Alternatively, use terminal commands in VSCode, such as:
       ```
       cp bin/* /mnt/d/DungeonKeeper/
       ```
-   - (Windows) Note that you must write your DK game directory as a Linux directory, `/mnt/d/DungeonKeeper/` would be equivalent to `D:\DungeonKeeper\`
+   - **(Windows Users)** Remember to format your DK game directory as a Linux path. For instance, `/mnt/d/DungeonKeeper/` corresponds to `D:\DungeonKeeper\`
 
 ### 9. Run the Game
    - Using your operating system manually browse to your game folder and double-click `keeperfx.exe`. Or set up a shortcut to it.
