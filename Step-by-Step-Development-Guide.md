@@ -64,7 +64,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       /mnt/d/Games/DungeonKeeper/keeperfx.exe -level 00021 -campaign personal -nointro -alex -altinput
       cd ~/keeperfx
       ```
-   - For more efficiency, link a bash script to the VSCode Task to auto-copy the files and initiate the game after compilation.
+   - For more efficiency, link a bash script to the VSCode Task to automatically copy the files and run the game after compilation.
 
 ## Tips
 
