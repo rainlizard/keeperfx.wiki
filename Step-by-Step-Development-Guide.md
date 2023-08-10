@@ -22,7 +22,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16
       ```
 
-### 5. Get the Source Code
+### 5. Clone the Source Code
 
    - (Windows) Open a WSL terminal then follow the steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
 
@@ -41,14 +41,14 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 
    - Click on `File -> Open Folder`, and select the `keeperfx` directory you created when you cloned the KeeperFX source code.
 
-### 7. Compile the Project
+### 7. Compile
    - (Windows) Before attempting to compile be sure you are in WSL Mode first. _(see step 6)_
    - Press `Ctrl` + `~` to open the terminal in VSCode.
    - Type `make standard` to begin compiling the project, or type `make -j8 standard` for a faster compile.
    - Once the compilation is done, the compiled files can be found in the `/bin/` subfolder of your keeperfx source directory.
 
 ### 8. Copy the Compiled Files to Your Game Directory
-   - You must now copy-paste the compiled files from the `/bin/` folder into the KeeperFX directory, replacing the originals. Be sure to only copy those files and not cut/move them out of the `/bin/` folder, because leaving copies in there will allow for faster subsequent compiling.
+   - You must now copy-paste the compiled files from the `/bin/` folder into your Dungeon Keeper game directory, replacing the originals. Be sure to only copy those files and not cut/move them out of the `/bin/` folder, because leaving copies in there will allow for faster subsequent compiling.
    - To view the compiled files in your operating system, go to the `Explorer` tab of VSCode and look for the `/bin/` directory, then right click on it and click "Reveal in Explorer" to see the real files.
 
    - Alternatively, you can use commands from the VSCode terminal, for example:
