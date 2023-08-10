@@ -37,7 +37,9 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 ### 6. Open the Project in VSCode
 
    - (Windows) Put VSCode in WSL Mode first before opening the project. Open the `Extensions` tab, search for "WSL" and install the extension. Then click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL Mode.
-
+   1. a
+   2. b
+   3. c
    - Click on `File -> Open Folder`, and select the `keeperfx` directory you created when you cloned the KeeperFX source code.
 
 ### 7. Compile
