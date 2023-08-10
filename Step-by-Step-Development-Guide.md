@@ -68,16 +68,17 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 
 ## Tips
 
-- Manually typing out _make_ commands can be tiresome, use Tasks in VSCode instead. You can press `Ctrl`+`Shift`+`B` to run the automatic 'Compile' task that comes set up with KeeperFX. There's also a "Clean" task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
+- Instead of manually typing out 'make -j8 standard', use the included 'Compile' task by pressing `Ctrl`+`Shift`+`B` in VSCode.
+- There's also a 'Clean' task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
 
-- In `keeperfx.cfg` set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE` to further reduce the time spent in the iteration loop.
+- To speed up development, modify `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
 
-- Subsequent compiles will be much faster due to caching. However, if you alter any header files in the source code, you will need to run `make clean` to prevent unexpected bugs or crashes, but keep in mind this will remove the "cached" status and your next compile will take a longer time.
+- If modifying header files (`.h`, `.hpp`), remember you must execute `make clean` to avoid bugs. Note: subsequent compilations will take longer after running `make clean`.
 
-- (Windows) If you have compilation issues, there is a very good chance you can resolve it by reinstalling WSL and starting over:
-   - Open a command prompt and type `wsl --list` to list all installed distributions.
-   - Uninstall the distribution with the command: `wsl --unregister distroName` (replace 'distroName' with the name of the distribution you listed).
-   - Setup to use WSL2 instead of WSL1: `wsl --set-default-version 2`
-   - Then install with: `wsl --install -d Ubuntu`
+- **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
+   - Open a command prompt and list distributions: `wsl --list`
+   - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
+   - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
+   - Install Ubuntu: `wsl --install -d Ubuntu`
 
-If any of the steps in this guide weren't explanatory enough, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
+If you find any step in this guide unclear, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
