@@ -43,15 +43,18 @@ WSL allows you to run Linux commands on Windows, it's essential for compiling Ke
    - Click on `File -> Open Folder`, and select the `keeperfx` directory you created when you cloned the KeeperFX source code.
 
 ### 7. Compile the Project
+   - (Windows) Before attempting to compile be sure you are in WSL Mode first. _(see step 6)_
    - Press `Ctrl` + `~` to open the terminal in VSCode.
    - Type `make standard` to begin compiling the project, or type `make -j8 standard` for a faster compile.
    - Once the compilation is done, the compiled files can be found in the `/bin/` subfolder of your keeperfx source directory.
-   - You can access the `/bin/` subfolder from the `Explorer` tab of VSCode, look for the `/bin/` directory, right click on it and click "Reveal in Explorer" to see the real files.
-   - (Windows) Before attempting to compile be sure you are in WSL Mode first. _(see step 6)_
 
 ### 8. Copy the Compiled Files to Your Game Directory
+   - You must now copy-paste the files from the `/bin/` folder into the KeeperFX directory, replacing the originals. Be sure to only copy the files and not cut/move the files out of the `/bin/` folder, because leaving copies in there will allow for faster subsequent compiling.
+
+   - (Windows) From the VSCode terminal
    - Navigate to the `/bin/` subfolder and copy-paste those files into the KeeperFX directory, replacing the originals.
    - Alternatively, use VSCode's terminal to copy-paste those files into the KeeperFX directory, replacing the originals.
+   - You can access the `/bin/` subfolder from the `Explorer` tab of VSCode, look for the `/bin/` directory, right click on it and click "Reveal in Explorer" to see the real files.
 
 ### 9. Run the Game
    - Using your operating system manually browse to your game folder and double-click `keeperfx.exe`. Or set up a shortcut to it.
