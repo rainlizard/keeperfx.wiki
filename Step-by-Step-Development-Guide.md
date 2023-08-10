@@ -81,4 +81,4 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
    - Install Ubuntu: `wsl --install -d Ubuntu`
 
-If you find any step in this guide unclear, seek out further help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
+If you find any step in this guide unclear, seek out help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
