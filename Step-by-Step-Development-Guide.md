@@ -73,7 +73,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 
 - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
 
-- If modifying header files (`.h`, `.hpp`), remember you must execute `make clean` to avoid bugs. Note: subsequent compilations will take longer after running `make clean`.
+- If modifying header files (`.h`, `.hpp`), remember you must run `make clean` to avoid bugs. Note: subsequent compilations will take longer after running `make clean`.
 
 - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
    - Open a command prompt and list distributions: `wsl --list`
