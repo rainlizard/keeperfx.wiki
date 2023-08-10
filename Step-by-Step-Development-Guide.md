@@ -9,8 +9,8 @@
 
 WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX on Windows.
 
-   - **For Linux Users**: Skip this step.
-   - **For Windows Users**:
+   - **(For Linux Users)** Skip this step.
+   - **(For Windows Users)**
       - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and enter `wsl --install`
       - To launch WSL: either search for WSL in the Start Menu or type `wsl` into a command prompt. Within VSCode, you can activate WSL Mode (more on this in _step 6_)
 
@@ -32,15 +32,14 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       ```
       git clone --recursive https://github.com/dkfans/keeperfx.git
       ```
-   - **For Windows users**: do not use a normal command prompt for git clone, this must be done inside a WSL terminal so that it's installed inside the WSL directory)
+   - **(For Windows users)** Do not use a normal command prompt for git clone, this must be done inside a WSL terminal so that it's installed inside the WSL directory.
 
 ### 6. Open the Project in VSCode
-
-   - (Windows) Put VSCode in WSL Mode first before opening the project. Open the `Extensions` tab, search for "WSL" and install the extension. Then click the blue icon in the bottom left corner to "Open a Remote Window" and put VSCode in WSL Mode.
-   1. a
-   2. b
-   3. c
-   - Click on `File -> Open Folder`, and select the `keeperfx` directory you created when you cloned the KeeperFX source code.
+   - **(For Windows Users)** Put VSCode in WSL Mode first before opening the project:
+      - Open the Extensions tab.
+      - Search for and install the "WSL" extension.
+      - Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
+   - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
 
 ### 7. Compile
    - (Windows) Before attempting to compile be sure you are in WSL Mode first. _(see step 6)_
