@@ -1,5 +1,5 @@
 ### 1. Install KeeperFX Alpha
-   - Ensure you're using the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX. Otherwise issues can arise.
+   - Ensure you're using the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX, otherwise issues can arise.
 
 ### 2. Install Visual Studio Code
 
