@@ -57,16 +57,16 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - **(Windows Users)** Remember to format your DK game directory as a Linux path. For instance, `/mnt/d/DungeonKeeper/` corresponds to `D:\DungeonKeeper\`
 
 ### 9. Run the Game
-   - Using your operating system manually browse to your game folder and double-click `keeperfx.exe`. Or set up a shortcut to it.
-   - Alternatively, use VSCode's terminal to run the game:
+   - Navigate to your game directory and double-click `keeperfx.exe`, or a shortcut to it.
+   - Alternatively, use the VSCode terminal:
       ```
       cd /mnt/d/DungeonKeeper/
       /mnt/d/DungeonKeeper/keeperfx.exe -level 00021 -campaign personal -nointro -alex -altinput
       cd ~/keeperfx
       ```
-   - Better yet, attach a bash script to the VSCode Task and automatically copy the files and launch the game when it's compiled
+   - For more efficiency, link a bash script to the VSCode Task to auto-copy the files and initiate the game after compilation.
 
-## Extra
+## Tips
 
 - Manually typing out _make_ commands can be tiresome, use Tasks in VSCode instead. You can press `Ctrl`+`Shift`+`B` to run the automatic 'Compile' task that comes set up with KeeperFX. There's also a "Clean" task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
 
