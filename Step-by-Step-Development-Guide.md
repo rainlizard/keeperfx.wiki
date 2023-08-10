@@ -54,7 +54,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       ```
       cp bin/* /mnt/d/DungeonKeeper/
       ```
-   - **(Windows Users)** Remember to format your DK game directory as a Linux path. For instance, `/mnt/d/DungeonKeeper/` corresponds to `D:\DungeonKeeper\`
+   - **(Windows Users)** Remember to format your DK game directory as a Linux path. For instance, `D:\Games\DungeonKeeper\` corresponds to `/mnt/d/Games/DungeonKeeper/`
 
 ### 9. Run the Game
    - Navigate to your game directory and double-click `keeperfx.exe`, or a shortcut to it.
