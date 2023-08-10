@@ -48,7 +48,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
 ### 8. Copy the Compiled Files to Your Game Directory
-   - Copy (don't cut) and paste the compiled files from `/bin/` to your game directory, replacing the originals. Leaving copies inside your `/bin/` folder allows for faster subsequent compiling.
+   - Copy (don't cut) and paste the compiled files from `/bin/` to your game directory, replacing the originals. Leave copies inside your `/bin/` folder for faster subsequent compiling.
    - In VSCode's 'Explorer' tab, locate the `/bin/` directory, right-click on it and choose "Reveal in Explorer" to view the compiled files in your system.
    - Alternatively, use terminal commands in VSCode, such as:
       ```
