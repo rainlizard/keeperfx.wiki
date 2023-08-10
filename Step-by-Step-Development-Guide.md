@@ -71,7 +71,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 - Instead of manually typing out 'make -j8 standard', use the included 'Compile' task by pressing `Ctrl`+`Shift`+`B` in VSCode.
 - There's also a 'Clean' task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
 
-- To speed up development, modify `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
+- To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
 
 - If modifying header files (`.h`, `.hpp`), remember you must execute `make clean` to avoid bugs. Note: subsequent compilations will take longer after running `make clean`.
 
