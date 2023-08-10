@@ -1,19 +1,18 @@
 ### 1. Install KeeperFX Alpha
-   - Download and install the [latest alpha patch](https://keeperfx.net/downloads). It's important that you are on the latest version of KeeperFX while running your compiled binary, otherwise issues could arise.
+   - Ensure you're using the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX. Mismatched versions can cause issues.
 
 ### 2. Install Visual Studio Code
 
-   - Download and install [Visual Studio Code](https://code.visualstudio.com/). This code editor is compatible with both Windows and Linux.
+   - Install [Visual Studio Code](https://code.visualstudio.com/), available for both Windows and Linux.
 
 ### 3. Set Up Your WSL Environment
 
-WSL allows you to run Linux commands on Windows, it's essential for compiling KeeperFX on Windows.
+WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX on Windows.
 
-   - (Linux) Linux users can skip this step.
-
-   - (Windows) [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites) by typing `wsl --install` into a command prompt.
-
-      - **How to run WSL**: Open your Start Menu, type `WSL` and click "WSL". Or type `wsl` into a command prompt. You can also put VSCode in WSL Mode, more on that later.
+   - **For Linux Users**: Skip this step.
+   - **For Windows Users**:
+      - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and enter `wsl --install`
+      - To launch WSL: either search for WSL in the Start Menu or type `wsl` into a command prompt. Within VSCode, you can activate WSL Mode (more on this in _step 6_)
 
 ### 4. Install Required Packages
 
