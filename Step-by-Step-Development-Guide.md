@@ -23,17 +23,16 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       ```
 
 ### 5. Clone the Source Code
-
-   - (Windows) Open a WSL terminal then follow the steps below to git clone it. **(note: do not use a normal command prompt, this must be done using a WSL terminal)**
-
-   - Navigate the directory to where you want to install the source code to, such as your home folder:
+   - In a WSL terminal or Linux terminal:
+      - Navigate to the desired directory you want to install the source code to, such as your home folder: 
       ```
       cd ~
       ```
-      Then download and clone the KeeperFX source code using the command:
+      - Then clone the KeeperFX source code using the command:
       ```
       git clone --recursive https://github.com/dkfans/keeperfx.git
       ```
+   - **For Windows users**: do not use a normal command prompt for git clone, this must be done inside a WSL terminal so that it's installed inside the WSL directory)
 
 ### 6. Open the Project in VSCode
 
