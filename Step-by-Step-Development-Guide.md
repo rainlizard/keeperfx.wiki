@@ -47,13 +47,13 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
 ### 8. Copy the Compiled Files to Your Game Directory
-   - Copy and paste the compiled files from `/bin/` to your game directory, replacing the originals. Do not cut/delete the copies inside your `/bin/` folder, keep them there for faster subsequent compiling.
    - In VSCode's 'Explorer' tab, locate the `/bin/` directory, right-click on it and choose "Reveal in Explorer" to view the compiled files in your system.
-   - Alternatively, use terminal commands in VSCode, such as:
+   - Copy and paste the compiled files from `/bin/` to your game directory, replacing the originals. Do not cut/delete the copies inside your `/bin/` folder, keep them there for faster subsequent compiling.
+   - For a quicker method of copy-pasting the files, use terminal commands in VSCode, such as:
       ```
       cp bin/* /mnt/d/Games/DungeonKeeper/
       ```
-   - **(Windows Users)** Remember to format your DK game directory as a Linux path. For instance, `D:\Games\DungeonKeeper\` corresponds to `/mnt/d/Games/DungeonKeeper/`
+   - **(Windows Users)** Remember to format your DK game directory as a Linux path. For example, `D:\Games\DungeonKeeper\` corresponds to `/mnt/d/Games/DungeonKeeper/`
 
 ### 9. Run the Game
    - Navigate to your game directory and double-click `keeperfx.exe`, or a shortcut to it.
