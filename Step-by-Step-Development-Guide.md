@@ -42,8 +42,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
 
 ### 7. Compile
-   - Press `Ctrl` + `~` to open the terminal in VSCode.
-   - Type `make standard` to begin compiling the project, or `make -j8 standard` for a faster compile.
+   - In VSCode run the 'Compile' task by pressing `Ctrl`+`Shift`+`B`.
    - After the files are compiled, you'll find them in the `/bin/` subfolder of your source code.
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
@@ -67,18 +66,12 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - For more efficiency, link a bash script to the VSCode Task to automatically copy the files and run the game after compilation.
 
 ## Tips
-
-- Instead of manually typing out 'make -j8 standard', use the included 'Compile' task by pressing `Ctrl`+`Shift`+`B` in VSCode.
-- There's also a 'Clean' task but it's harder to access, you'll have to type `Run task` into the command palette (`Ctrl`+`Shift`+`P`). In VSCode's _Keyboard Shortcuts_ you can bind "Tasks: Run Task" to a key so you can access both tasks. Or just type `make clean` into the terminal.
-
-- To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
-
-- If modifying header files (`.h`, `.hpp`), remember you must run `make clean` to avoid bugs. Note: subsequent compilations will take longer after running `make clean`.
-
-- **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
-   - Open a command prompt and list distributions: `wsl --list`
-   - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
-   - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
-   - Install Ubuntu: `wsl --install -d Ubuntu`
+   - For an alternative method of compiling, in VSCode press `Ctrl` + `~` to open the terminal then type `make all` or `make -j8 all` for a faster compile.
+   - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
+   - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
+      - Open a command prompt and list distributions: `wsl --list`
+      - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
+      - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
+      - Install Ubuntu: `wsl --install -d Ubuntu`
 
 If you find any step in this guide unclear, seek out help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
