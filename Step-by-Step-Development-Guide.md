@@ -41,7 +41,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       - Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
 
-### 7. Configure the Game Directory in `user.json`
+### 7. Configure the Game Directory
    - After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. This file needs to be edited to specify your game directory.
 
    - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
