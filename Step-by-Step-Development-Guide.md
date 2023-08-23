@@ -44,7 +44,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
 
 ### 7. Configure the Game Directory
-   - After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. This file needs to be edited to specify your game directory.
+   - After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. For the VSCode build task to work, this file needs to be edited to specify your game directory.
 
    - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
 
@@ -61,7 +61,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
 
 ### 8. Run the Build Task
-   - In VSCode run the default build task by pressing `Ctrl`+`Shift`+`B`, if you get an error follow its instructions or seek help.
+   - In VSCode run the build task by pressing `Ctrl`+`Shift`+`B`, if you get an error follow its instructions or seek help.
    - After the executable is compiled it'll be automatically copied to your game directory (replacing your existing executable) and the game will automatically launch.
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
@@ -71,7 +71,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 
 ## Compiling Manually
 
-If you prefer to compile manually rather than using the default build task in VSCode, follow these steps:
+If you prefer to compile manually rather than using the build task in VSCode, follow these steps:
 
 ### 1. Compile the Source Code
 - Open the terminal in VSCode by pressing `Ctrl` + `~`.
