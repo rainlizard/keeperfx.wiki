@@ -1,3 +1,5 @@
+If you find any step in this guide unclear, seek out help on the [discord](https://discord.gg/zKTjfDh).
+
 ### 1. Install KeeperFX Alpha
    - Ensure you're using the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX, otherwise issues can arise.
 
@@ -63,6 +65,16 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - After the executable is compiled it'll be automatically copied to your game directory (replacing your existing executable) and the game will automatically launch.
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
+## Tips
+   - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
+   - Press `Alt`+`F4` to close the game quickly.
+   - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
+   - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
+      - Open a command prompt and list distributions: `wsl --list`
+      - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
+      - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
+      - Install Ubuntu: `wsl --install -d Ubuntu`
+
 ## Compiling Manually
 
 If you prefer to compile manually rather than using the default build task in VSCode, follow these steps:
@@ -107,15 +119,3 @@ If you prefer to compile manually rather than using the default build task in VS
 | pkg-sfx* | Generate sound DAT files from wave files.
 
 *Not all commands currently work with WSL. You need MinGW with MSYS for those.
-
-## Tips
-   - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
-   - Press `Alt`+`F4` to close the game quickly.
-   - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
-   - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
-      - Open a command prompt and list distributions: `wsl --list`
-      - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
-      - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
-      - Install Ubuntu: `wsl --install -d Ubuntu`
-
-If you find any step in this guide unclear, seek out help on the [Keeperklan Discord](https://discord.gg/zKTjfDh).
