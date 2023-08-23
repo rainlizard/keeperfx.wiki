@@ -19,8 +19,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - Open a WSL terminal or Linux terminal and use these commands:
       ```
       sudo apt update
-      sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16
-      sudo apt-get install -y jq
+      sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
       ```
 
 ### 5. Clone the Source Code
