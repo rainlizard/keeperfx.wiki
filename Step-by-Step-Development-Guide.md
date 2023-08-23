@@ -91,6 +91,23 @@ If you prefer to compile manually rather than using the default build task in VS
    cd ~/keeperfx
    ```
 
+### List of 'make' Commands
+| *command* | *description* |
+|:------- |:---------------- |
+| standard | build binaries for 'standard release' of KeeperFX
+| heavylog | build binaries for 'heavylog release' of KeeperFX
+| clean | removes files created during previous builds
+| all | cleans if necessary, then runs standard
+| pkg-languages | generate text strings DAT files from PO/POT translation sources
+| pkg-gfx* | generate all graphics DAT/TAB/RAW/PAL files from PNG bitmaps
+| pkg-landviews* | generate only landview graphics
+| pkg-menugfx* | generate only menu graphics
+| pkg-enginegfx* | generate only engine graphics
+| pkg-sfx* | generate sound DAT files from wave files.
+| package | compress binaries and other files into 7z archive
+
+* Not all commands currently work with WSL. You need MinGW with MSYS for those.
+
 ## Tips
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
    - Press `Alt`+`F4` to close the game quickly.
