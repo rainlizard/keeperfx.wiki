@@ -121,3 +121,4 @@ If you prefer to compile manually rather than using the default build task in VS
       - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
       - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
       - Install Ubuntu: `wsl --install -d Ubuntu`
+   - For other issues, ask on the [discord](https://discord.gg/zKTjfDh)
