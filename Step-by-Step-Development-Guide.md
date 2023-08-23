@@ -11,8 +11,8 @@ If you find any step in this guide unclear, seek out help on the [discord](https
 
 WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX on Windows.
 
-   - **(Linux Users)** Skip this step.
-   - **(Windows Users)**
+   - **(Linux users)** Skip this step.
+   - **(Windows users)**
       - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and type: `wsl --install`
       - To launch WSL: either search for WSL in the Start Menu or type `wsl` into a command prompt. Within VSCode, you can activate WSL Mode (more on this in _step 6_)
 
@@ -37,7 +37,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - **(Windows users)** Do not use a normal command prompt for `git clone`, this must be done inside a WSL terminal so that it's installed inside the WSL directory.
 
 ### 6. Open the Project in VSCode
-   - **(Windows Users)** Put VSCode in WSL Mode first before opening the project:
+   - **(Windows users)** Put VSCode in WSL Mode first before opening the project:
       - Open the Extensions tab.
       - Search for and install the "WSL" extension.
       - Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
@@ -49,11 +49,11 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
 
    - **Set Your Dungeon Keeper Game Directory**:
-      - **(Linux Users)** Example path:
+      - **(Linux users)** Example path:
       ```
       "game_directory": "/home/username/.wine/drive_c/dungeonkeeper/",
       ```
-      - **(Windows Users)** Use forward slashes and prefix the path with `/mnt/` followed by the drive letter in lowercase. For example, if your game directory is `D:/Games/DungeonKeeper/`, you should write it as:
+      - **(Windows users)** Use forward slashes and prefix the path with `/mnt/` followed by the drive letter in lowercase. For example, if your game directory is `D:/Games/DungeonKeeper/`, you should write it as:
       ```
       "game_directory": "/mnt/d/Games/DungeonKeeper/",
       ```
