@@ -44,9 +44,9 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 ### 7. Configure the Game Directory in `user.json`
    - After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. This file needs to be edited to specify your game directory.
 
-   - 1. Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
+   - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
 
-   - 2. **Set Your Dungeon Keeper Game Directory**:
+   - **Set Your Dungeon Keeper Game Directory**:
 
       - **Linux Users**: Use Linux path formatting. For example:
       ```
