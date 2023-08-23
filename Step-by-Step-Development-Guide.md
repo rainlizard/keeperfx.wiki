@@ -58,12 +58,20 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       - Modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
       - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
 
-### 8. Compile
+### 8. Run the Build Task
+   - In VSCode run the default build task by pressing `Ctrl`+`Shift`+`B`
+   - If you get any errors, follow their instructions or seek help
+   - After the executable is compiled it'll be automatically copied to your game directory (replacing your existing executable) and the game will automatically launch
+   - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
+
+## Compiling manually
+   - For an alternative method of compiling, in VSCode press `Ctrl` + `~` to open the terminal then type `make all` or `make -j8 all` for a faster compile.
+1. Compile
    - In VSCode run the 'Compile' task by pressing `Ctrl`+`Shift`+`B`.
    - After the files are compiled, you'll find them in the `/bin/` subfolder of your source code.
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
-### 9. Copy the Compiled Files to Your Game Directory
+2. Copy the Compiled Files to Your Game Directory
    - In VSCode's 'Explorer' tab, locate the `/bin/` directory, right-click on it and choose "Reveal in Explorer" to view the compiled files in your system.
    - Copy and paste the compiled files from `/bin/` to your game directory, replacing the originals. Do not cut/delete the copies inside your `/bin/` folder, keep them there for faster subsequent compiling.
    - For a quicker method of copy-pasting the files, use terminal commands in VSCode, such as:
@@ -72,7 +80,7 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       ```
    - **(Windows Users)** Remember to format your DK game directory as a Linux path. For example, `D:\Games\DungeonKeeper\` corresponds to `/mnt/d/Games/DungeonKeeper/`
 
-### 10. Run the Game
+3. Run the Game
    - Navigate to your game directory and double-click `keeperfx.exe`, or a shortcut to it.
    - Alternatively, use the VSCode terminal:
       ```
@@ -83,7 +91,6 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - For more efficiency, link a bash script to the VSCode Task to automatically copy the files and run the game after compilation.
 
 ## Tips
-   - For an alternative method of compiling, in VSCode press `Ctrl` + `~` to open the terminal then type `make all` or `make -j8 all` for a faster compile.
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
    - Press `Alt`+`F4` to close the game quickly.
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
