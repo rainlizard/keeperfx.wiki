@@ -106,7 +106,7 @@ If you prefer to compile manually rather than using the default build task in VS
 | pkg-enginegfx* | Generate only engine graphics
 | pkg-sfx* | Generate sound DAT files from wave files.
 
-* Not all commands currently work with WSL. You need MinGW with MSYS for those.
+*Not all commands currently work with WSL. You need MinGW with MSYS for those.
 
 ## Tips
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
