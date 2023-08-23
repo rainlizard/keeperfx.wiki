@@ -47,16 +47,15 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
 
    - **Set Your Dungeon Keeper Game Directory**:
-
-      - **Linux Users**: Use Linux path formatting. For example:
+      - **(Linux Users)** Example path:
       ```
       "game_directory": "/home/username/.wine/drive_c/dungeonkeeper/",
       ```
-      - **Windows Users**: Use forward slashes and prefix the path with `/mnt/` followed by the drive letter in lowercase. For instance, if your game directory is `D:/Games/DungeonKeeper/`, you should write it as:
+      - **(Windows Users)** Use forward slashes and prefix the path with `/mnt/` followed by the drive letter in lowercase. For example, if your game directory is `D:/Games/DungeonKeeper/`, you should write it as:
       ```
       "game_directory": "/mnt/d/Games/DungeonKeeper/",
       ```
-      - **Configure Game Arguments**: Modify the `game_arguments` section to designate the level and the name of the campaign/mappack you wish to load immediately upon game launch.
+      - Modify the `game_arguments` section to designate the level and the name of the campaign/mappack you wish to load immediately upon game launch.
 
 ### 8. Compile
    - In VSCode run the 'Compile' task by pressing `Ctrl`+`Shift`+`B`.
