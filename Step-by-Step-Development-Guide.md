@@ -63,31 +63,33 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
    - After the executable is compiled it'll be automatically copied to your game directory (replacing your existing executable) and the game will automatically launch.
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
-## Compiling manually
-   - For an alternative method of compiling, in VSCode press `Ctrl` + `~` to open the terminal then type `make all` or `make -j8 all` for a faster compile.
-1. Compile
-   - In VSCode run the 'Compile' task by pressing `Ctrl`+`Shift`+`B`.
-   - After the files are compiled, you'll find them in the `/bin/` subfolder of your source code.
-   - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
+## Compiling Manually
 
-2. Copy the Compiled Files to Your Game Directory
-   - In VSCode's 'Explorer' tab, locate the `/bin/` directory, right-click on it and choose "Reveal in Explorer" to view the compiled files in your system.
-   - Copy and paste the compiled files from `/bin/` to your game directory, replacing the originals. Do not cut/delete the copies inside your `/bin/` folder, keep them there for faster subsequent compiling.
-   - For a quicker method of copy-pasting the files, use terminal commands in VSCode, such as:
-      ```
-      cp bin/* /mnt/d/Games/DungeonKeeper/
-      ```
-   - **(Windows Users)** Remember to format your DK game directory as a Linux path. For example, `D:\Games\DungeonKeeper\` corresponds to `/mnt/d/Games/DungeonKeeper/`
+If you prefer to compile manually rather than using the default build task in VSCode, follow these steps:
 
-3. Run the Game
-   - Navigate to your game directory and double-click `keeperfx.exe`, or a shortcut to it.
-   - Alternatively, use the VSCode terminal:
-      ```
-      cd /mnt/d/Games/DungeonKeeper/
-      /mnt/d/Games/DungeonKeeper/keeperfx.exe -level 00021 -campaign personal -nointro -alex -altinput
-      cd ~/keeperfx
-      ```
-   - For more efficiency, link a bash script to the VSCode Task to automatically copy the files and run the game after compilation.
+### 1. Compile the Source Code
+- Open the terminal in VSCode by pressing `Ctrl` + `~`.
+- Type `make all` to compile. For a faster compile, you can use `make -j8 all`.
+- Once the compilation is complete, the compiled files will be located in the `/bin/` subfolder of your source code.
+- **(Windows users)** If you encounter any issues, ensure you're in WSL Mode. Refer to _step 6_ from the main guide.
+
+### 2. Transfer the Compiled Files to Your Game Directory
+- In the 'Explorer' tab of VSCode, find the `/bin/` directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
+- Manually copy the files from `/bin/` and paste them into your game directory, overwriting the existing files. Retain the copies in your `/bin/` directory for quicker future compilations.
+- For a more efficient method, use the terminal in VSCode with the command:
+   ```
+   cp bin/* /mnt/d/Games/DungeonKeeper/
+   ```
+- **(Windows Users)** Ensure you use the Linux path format for your Dungeon Keeper game directory. For instance, `D:\Games\DungeonKeeper\` should be `/mnt/d/Games/DungeonKeeper/`.
+
+### 3. Launch the Game
+- Go to your game directory and double-click on `keeperfx.exe`. You can also use a shortcut if you have one.
+- Alternatively, use the terminal in VSCode:
+   ```
+   cd /mnt/d/Games/DungeonKeeper/
+   /mnt/d/Games/DungeonKeeper/keeperfx.exe -level 00021 -campaign personal -nointro -alex -altinput
+   cd ~/keeperfx
+   ```
 
 ## Tips
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
