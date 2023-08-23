@@ -114,6 +114,21 @@ If you prefer to compile manually rather than using the build task in VSCode, fo
 
 *Not all commands currently work with WSL. You need MinGW with MSYS for those.
 
+## WSL1 vs WSL2
+
+On Windows there are two big aspects that will affect your compile speed, the directory you install the source code to and your WSL version.
+
+Whether to use WSL1 or WSL2 depends on where you've installed the source code.
+
+| | C:\Github\keeperfx\ | \\wsl$ directory |
+|:------- |:------------------- |:------------------- |
+| WSL1 | Fast | Slow
+| WSL2 | Slow | Fast
+
+If you ever get this popup, just click `Don't show again`. WSL2 is not always the best choice.
+![Untitled](https://github.com/rainlizard/keeperfx/assets/15337628/0cdb211d-8ce3-48c4-8f13-4aeb3d4d596f)
+
+
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
    - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
