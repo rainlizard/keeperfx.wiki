@@ -92,19 +92,19 @@ If you prefer to compile manually rather than using the default build task in VS
    ```
 
 ### List of 'make' Commands
-| *command* | *description* |
+| *Command* | *Description* |
 |:------- |:---------------- |
-| standard | build binaries for 'standard release' of KeeperFX
-| heavylog | build binaries for 'heavylog release' of KeeperFX
-| clean | removes files created during previous builds
-| all | cleans if necessary, then runs standard
-| package | compress binaries and other files into 7z archive
-| pkg-languages | generate text strings DAT files from PO/POT translation sources
-| pkg-gfx* | generate all graphics DAT/TAB/RAW/PAL files from PNG bitmaps
-| pkg-landviews* | generate only landview graphics
-| pkg-menugfx* | generate only menu graphics
-| pkg-enginegfx* | generate only engine graphics
-| pkg-sfx* | generate sound DAT files from wave files.
+| standard | Build binaries for 'standard release' of KeeperFX
+| heavylog | Build binaries for 'heavylog release' of KeeperFX
+| clean | Removes files created during previous builds
+| all | Cleans if necessary, then runs standard
+| package | Compress binaries and other files into 7z archive
+| pkg-languages | Generate text strings DAT files from PO/POT translation sources
+| pkg-gfx* | Generate all graphics DAT/TAB/RAW/PAL files from PNG bitmaps
+| pkg-landviews* | Generate only landview graphics
+| pkg-menugfx* | Generate only menu graphics
+| pkg-enginegfx* | Generate only engine graphics
+| pkg-sfx* | Generate sound DAT files from wave files.
 
 * Not all commands currently work with WSL. You need MinGW with MSYS for those.
 
