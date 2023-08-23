@@ -59,9 +59,8 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
 
 ### 8. Run the Build Task
-   - In VSCode run the default build task by pressing `Ctrl`+`Shift`+`B`
-   - If you get any errors, follow their instructions or seek help
-   - After the executable is compiled it'll be automatically copied to your game directory (replacing your existing executable) and the game will automatically launch
+   - In VSCode run the default build task by pressing `Ctrl`+`Shift`+`B`, if you get an error follow its instructions or seek help.
+   - After the executable is compiled it'll be automatically copied to your game directory (replacing your existing executable) and the game will automatically launch.
    - **(Windows users)** If you have trouble, ensure you're in WSL Mode first. _(see step 6)_
 
 ## Compiling manually
