@@ -68,12 +68,6 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
 ## Tips
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
    - Press `Alt`+`F4` to close the game quickly.
-   - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
-   - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
-      - Open a command prompt and list distributions: `wsl --list`
-      - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
-      - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
-      - Install Ubuntu: `wsl --install -d Ubuntu`
 
 ## Compiling Manually
 
@@ -119,3 +113,11 @@ If you prefer to compile manually rather than using the default build task in VS
 | pkg-sfx* | Generate sound DAT files from wave files.
 
 *Not all commands currently work with WSL. You need MinGW with MSYS for those.
+
+## Troubleshooting
+   - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
+   - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
+      - Open a command prompt and list distributions: `wsl --list`
+      - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
+      - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
+      - Install Ubuntu: `wsl --install -d Ubuntu`
