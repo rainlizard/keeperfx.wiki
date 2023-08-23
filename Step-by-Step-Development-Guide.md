@@ -98,13 +98,13 @@ If you prefer to compile manually rather than using the default build task in VS
 | heavylog | build binaries for 'heavylog release' of KeeperFX
 | clean | removes files created during previous builds
 | all | cleans if necessary, then runs standard
+| package | compress binaries and other files into 7z archive
 | pkg-languages | generate text strings DAT files from PO/POT translation sources
 | pkg-gfx* | generate all graphics DAT/TAB/RAW/PAL files from PNG bitmaps
 | pkg-landviews* | generate only landview graphics
 | pkg-menugfx* | generate only menu graphics
 | pkg-enginegfx* | generate only engine graphics
 | pkg-sfx* | generate sound DAT files from wave files.
-| package | compress binaries and other files into 7z archive
 
 * Not all commands currently work with WSL. You need MinGW with MSYS for those.
 
