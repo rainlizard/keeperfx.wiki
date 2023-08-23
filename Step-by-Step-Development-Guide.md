@@ -121,5 +121,5 @@ If you prefer to compile manually rather than using the default build task in VS
       - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
       - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
       - Install Ubuntu: `wsl --install -d Ubuntu`
-   - Github Desktop users: Avoid using `File -> Clone repository` to the WSL directory. Instead please follow *step 5* and clone within a WSL terminal. However afterwards you may use `Add local repository` and input the WSL directory you installed the source code to.
+   - Github Desktop users: Avoid using `File -> Clone repository` to the WSL directory. Instead please follow *step 5* and clone within a WSL terminal. However, afterwards you may use `Add local repository` and input the WSL directory you installed the source code to.
    - For any other issues, ask on the [discord](https://discord.gg/zKTjfDh).
