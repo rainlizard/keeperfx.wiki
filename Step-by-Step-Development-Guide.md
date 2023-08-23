@@ -55,8 +55,8 @@ WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX
       ```
       "game_directory": "/mnt/d/Games/DungeonKeeper/",
       ```
-      - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
       - Modify the `game_arguments` section to designate the level and the name of the campaign/mappack you wish to load immediately upon game launch.
+      - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
 
 ### 8. Compile
    - In VSCode run the 'Compile' task by pressing `Ctrl`+`Shift`+`B`.
