@@ -123,8 +123,9 @@ You can check your current WSL version by typing `wsl --list --verbose` into a c
 Whether you should use WSL1 or WSL2 depends on where you've installed your source code. See this chart:
 | | WSL1 | WSL2 |
 |:------- |:------------------- |:------------------- |
-| C:\Github\keeperfx\ | Fast | Slow
-| \\wsl$ directory | Slow | Fast
+| **C:\\Github\\keeperfx\\** | Fast | Slow
+| **\\\\wsl$ directory** | Slow | Fast
+
 
 So with that in mind, your two options are:
 - Be on WSL1 with source code installed to a Windows directory
