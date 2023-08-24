@@ -106,13 +106,13 @@ If you prefer to compile manually rather than using the build task in VSCode, fo
 | all | Cleans if necessary, then runs standard
 | package | Compress binaries and other files into 7z archive
 | pkg-languages | Generate text strings DAT files from PO/POT translation sources
-| pkg-gfx* | Generate all graphics DAT/TAB/RAW/PAL files from PNG bitmaps
-| pkg-landviews* | Generate only landview graphics
-| pkg-menugfx* | Generate only menu graphics
-| pkg-enginegfx* | Generate only engine graphics
+| pkg-gfx | Generate all graphics DAT/TAB/RAW/PAL files from PNG bitmaps
+| pkg-landviews | Generate only landview graphics
+| pkg-menugfx | Generate only menu graphics
+| pkg-enginegfx | Generate only engine graphics
 | pkg-sfx* | Generate sound DAT files from wave files.
 
-*Not all commands currently work with WSL. You need MinGW with MSYS for those.
+*This command currently does not work with WSL. You need MinGW with MSYS for it.
 
 ## WSL1 vs WSL2
 
