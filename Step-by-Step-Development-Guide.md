@@ -121,15 +121,17 @@ On Windows there are two big aspects that will affect your compile speed, the di
 You can check your current WSL version by typing `wsl --list --verbose` into a command prompt, which will also list the name of your distribution, and you can set the WSL version with `wsl --set-version <NameOfDistribution> <Version>`
 
 Whether you should use WSL1 or WSL2 depends on where you've installed your source code. See this chart:
-| | C:\Github\keeperfx\ | \\wsl$ directory |
+| | WSL1 | WSL2 |
 |:------- |:------------------- |:------------------- |
-| WSL1 | Fast | Slow
-| WSL2 | Slow | Fast
+| C:\Github\keeperfx\ | Fast | Very slow
+| \\wsl$ directory | Slow | Fast
 
-If you want to install the source code to the `\\wsl$ directory` you'll need to use `git clone` while in a WSL terminal. However there are many downsides to this such as increased complexity and Github Desktop becomes very slow to access the files.
+The main thing you want to avoid is being on WSL2 while your source code is installed to a Windows directory. It results in massively degraded performance.
 
-So if you ever get this popup, just click `Don't show again`. WSL2 is not always the best choice.
+It is recommended that you stick with WSL1 and install the clone the source code to a Windows directory. So if you ever get this popup, just click `Don't show again`:
 ![Untitled](https://github.com/rainlizard/keeperfx/assets/15337628/0cdb211d-8ce3-48c4-8f13-4aeb3d4d596f)
+
+However, if you'd still like to install the source code to the `\\wsl$ directory` then you'll need to use `git clone` while in a WSL terminal. Keep in mind there are downsides to doing this such as increased complexity and Github Desktop becoming very slow to access the files.
 
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
