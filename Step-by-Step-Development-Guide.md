@@ -123,8 +123,8 @@ You can check your current WSL version by typing `wsl --list --verbose` into a c
 Whether you should use WSL1 or WSL2 depends on where you've installed your source code. See this chart:
 | | WSL1 | WSL2 |
 |:------- |:------------------- |:------------------- |
-| C:\Github\keeperfx\ | Fast | Slow
-| \\wsl$ directory | Slow | Fast
+| **C:\Github\keeperfx\** | Fast | Slow
+| **\\wsl$ directory** | Slow | Fast
 
 So with that in mind, your two options are:
 - Be on WSL1 with source code installed to a Windows directory
@@ -135,7 +135,7 @@ But because the second choice has increased complexity and makes Github Desktop 
 So if you ever get this popup, just click `Don't show again`, because WSL2 does not guarantee increased performance and can massively slow things down if you don't know what you're doing.
 ![Untitled](https://github.com/rainlizard/keeperfx/assets/15337628/0cdb211d-8ce3-48c4-8f13-4aeb3d4d596f)
 
-However if you'd still like to install the source code to the `\\wsl$` directory then you'll need to use `git clone` while in a WSL terminal (not a normal command prompt).
+However if you'd still like to use WSL2 then be sure to install the source code to the `\\wsl$` directory by using `git clone` while in a WSL terminal (not a normal command prompt).
 
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
