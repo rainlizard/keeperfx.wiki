@@ -132,7 +132,7 @@ So with that in mind, your two options are:
 
 But because the second choice has increased complexity and makes Github Desktop very slow to access the files, we recommend you stick with WSL1 and install the source code to a Windows directory.
 
-So if you ever get this popup, just click `Don't show again`, because WSL2 does NOT guarantee increased performance and can massively slow things down if you don't know what you're doing.
+So if you ever get this popup, just click `Don't show again`, because WSL2 does not guarantee increased performance and can massively slow things down if you don't know what you're doing.
 ![Untitled](https://github.com/rainlizard/keeperfx/assets/15337628/0cdb211d-8ce3-48c4-8f13-4aeb3d4d596f)
 
 However if you'd still like to install the source code to the `\\wsl$ directory` then you'll need to use `git clone` while in a WSL terminal (not a normal command prompt).
