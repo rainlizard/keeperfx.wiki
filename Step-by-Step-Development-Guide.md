@@ -131,7 +131,7 @@ So with that in mind, your two options are:
 
 But because the second option is much more complex to set up and slows down Github Desktop, we recommend staying on WSL1 with the source code in a Windows directory. If VSCode ever prompts you about upgrading to WSL2, you can ignore it and click `Don't show again`. WSL2 can massively slow things down if used incorrectly.
 
-To take advantage of WSL2, you will have to use the `git clone` command (see step 5) while in a WSL terminal, then write the correct game_directory path into `user.json`. VSCode also has a WSL extension.
+To take advantage of WSL2, you will have to use the `git clone` command *(see step 5)* while in a WSL terminal, then write the correct game_directory path into `user.json`. VSCode also has a WSL extension.
 
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
