@@ -78,7 +78,7 @@ After opening the project in VSCode for the first time, a `user.json` file will 
 To compile manually instead of using the VSCode build task, follow these steps:
 
 ### 1. Compile the Source Code
-Open a terminal *(see step 4)*, be sure you've navigated to the source code directory (VSCode's terminal does this automatically), then:
+Open a terminal *(refer to step 4)* and navigate to the source code directory, if you're using VSCode's terminal then it'll be there by default. Then:
    - **(Linux Users)**
       - Type `make all` to compile. For a faster compile, use `make -j8 all`
       - If you have any problems then try running `make clean` first.
