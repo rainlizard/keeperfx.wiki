@@ -131,7 +131,7 @@ So with that in mind, your two options are:
 
 But because the second option is much more complex to set up and slows down Github Desktop, we recommend staying on WSL1 with the source code in a Windows directory. If VSCode ever prompts you about upgrading to WSL2, you can ignore it and click `Don't show again`. WSL2 can massively slow things down if used incorrectly.
 
-To take advantage of WSL2, you will have to:
+If you still want to try WSL2, you will have to:
 - Use the `git clone` command *(see step 5)* while in a WSL terminal (**not** a normal command prompt).
 - Install the VSCode WSL extension. Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
 - Click `File -> Open Folder` and navigate through the WSL filesystem until you find `keeperfx` and open the project.
