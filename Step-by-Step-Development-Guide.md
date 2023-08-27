@@ -1,7 +1,7 @@
 If you find any step in this guide unclear, seek out help on the [discord](https://discord.gg/zKTjfDh).
 
 ### 1. Install KeeperFX Alpha
-   - Ensure you're using the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX, otherwise issues can arise.
+   - Make sure you're on the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX, otherwise issues can arise.
 
 ### 2. Install Visual Studio Code
 
@@ -9,7 +9,7 @@ If you find any step in this guide unclear, seek out help on the [discord](https
 
 ### 3. Set Up Your WSL Environment
 
-WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX on Windows.
+WSL allows you run Linux commands on Windows, essential for compiling KeeperFX on Windows.
 
    - **(Linux users)**
       - Skip this step.
@@ -31,10 +31,9 @@ sudo apt update
 sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
 ```
 
-
 ### 5. Clone the Source Code
    - **(Linux users)**
-      - Open a terminal, navigate to the directory you want to install the source code to, then clone the KeeperFX source code:
+      - In a terminal, navigate to your desired directory and clone the KeeperFX source code:
          ```
          cd ~
          git clone --recursive https://github.com/dkfans/keeperfx.git
@@ -44,7 +43,7 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
       - Open Github Desktop and sign in with your GitHub account.
       - Click `File -> Clone repository`.
       - Click the `URL` tab, then paste the KeeperFX repository URL: `https://github.com/dkfans/keeperfx.git`
-      - Choose a local path where you want to download the source code, then click "Clone".
+      - Choose a path where you want to download the source code, then click "Clone".
 
 ### 6. Open the Project in VSCode
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
@@ -52,45 +51,44 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
 ### 7. Configure the Game Directory
 After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. In order for the VSCode build task to work, this file needs to be edited to specify your game directory.
 
-   - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
-
+   - In the 'Explorer' tab of VSCode, open the `/.vscode/` sub-directory and open the `user.json` file.
    - **Set Your Dungeon Keeper Game Directory**:
       - **(Linux users)** Example path:
       ```
       "game_directory": "/home/username/.wine/drive_c/dungeonkeeper/",
       ```
-      - **(Windows users)** Example path: (be sure to use forward slashes)
+      - **(Windows users)** Example path (be sure to use forward slashes):
       ```
       "game_directory": "D:/Games/DungeonKeeper/",
       ```
-      - You can modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
-      - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
+      - You can also modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
+      - Save the file after editing it. If you get a 'parse error' be sure the comma placement is correct.
 
 ### 8. Run the Build Task
-   - In VSCode run the build task by pressing `Ctrl`+`Shift`+`B`, if you get an error follow its instructions or seek help.
-   - After the executable is compiled it'll be automatically copied to your game directory (it will replace your existing executable) and the game will automatically launch.
+   - In VSCode run the build task by pressing `Ctrl`+`Shift`+`B`. If an error occurs, follow its instructions or seek help.
+   - Once compiled, the new executable will be automatically copied to your game directory and the game will automatically launch.
 
 ## Tips
+   - Your initial compilation might take a while, but subsequent compilations will be much quicker. However, any modifications made to header files (`.h/.hpp`) or switching branches will result in longer compile times again.
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
    - Press `Alt`+`F4` to close the game quickly.
-   - Don't worry too much if your first compile takes a long time, subsequent compiles will be a lot faster. But editing header files `.h/.hpp` will require the compile to take a long time again.
 
 ## Compiling Manually
 
-If you prefer to compile manually rather than use the build task in VSCode, follow these steps:
+To compile manually instead of using the VSCode build task, follow these steps:
 
 ### 1. Compile the Source Code
-Open a terminal *(see step 4)*, be sure you've navigated to the source code (VSCode's terminal does this automatically), then:
+Open a terminal *(see step 4)*, be sure you've navigated to the source code directory (VSCode's terminal does this automatically), then:
    - **(Linux Users)**
-      - Type `make all` to compile. For a faster compile, you can use `make -j8 all`
-      - If you have problems compiling try running `make clean` first.
+      - Type `make all` to compile. For a faster compile, use `make -j8 all`
+      - If you have any problems then try running `make clean` first.
    - **(Windows Users)**
       - Type `wsl make all` to compile. For a faster compile, use `wsl make -j8 all`
-      - If you have problems compiling try running `wsl make clean` first.
+      - If you have any problems then try running `wsl make clean` first.
 
-Once the compilation is complete, the compiled files will be located in the `/bin/` subfolder of your source code.
+Once the compilation is complete, the compiled files will be in the `/bin/` sub-directory.
 
-### 2. Transfer the Compiled Files to Your Game Directory
+### 2. Transfer Compiled Files to Your Game Directory
 - In the 'Explorer' tab of VSCode, find the `/bin/` directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
 - Copy the files from `/bin/` and paste them into your game directory, overwriting the existing files.
 - For a more efficient method, use the terminal in VSCode with the command:
@@ -99,7 +97,7 @@ Once the compilation is complete, the compiled files will be located in the `/bi
    ```
 - **(Windows Users)** Ensure you use the Linux path format for your Dungeon Keeper game directory. For instance, `D:\Games\DungeonKeeper\` should be `/mnt/d/Games/DungeonKeeper/`.
 
-### 3. Launch the Game
+### 3. Start the Game
 - Go to your game directory and double-click on `keeperfx.exe`.
 You can also set up a game shortcut with launch arguments to load directly into a level, or use the terminal to launch it.
 
