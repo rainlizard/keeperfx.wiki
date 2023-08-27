@@ -89,17 +89,12 @@ Open a terminal *(refer to step 4)* and navigate to the source code directory, i
 Once the compilation is complete, the compiled files will be in the `/bin/` sub-directory.
 
 ### 2. Transfer Compiled Files to Your Game Directory
-- In the 'Explorer' tab of VSCode, find the `/bin/` directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
-- Copy the files from `/bin/` and paste them into your game directory, overwriting the existing files.
-- For a more efficient method, use the terminal in VSCode with the command:
-   ```
-   cp bin/* /mnt/d/Games/DungeonKeeper/
-   ```
-- **(Windows Users)** Ensure you use the Linux path format for your Dungeon Keeper game directory. For instance, `D:\Games\DungeonKeeper\` should be `/mnt/d/Games/DungeonKeeper/`.
+- In the 'Explorer' tab of VSCode, locate the `/bin/` sub-directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
+
+- Copy the files from `/bin/` and paste them into your game directory, replacing existing files. Or use the terminal to copy them.
 
 ### 3. Start the Game
-- Go to your game directory and double-click on `keeperfx.exe`.
-You can also set up a game shortcut with launch arguments to load directly into a level, or use the terminal to launch it.
+- Go to your game directory and double-click `keeperfx.exe`. Alternatively, set up a game shortcut with launch arguments, or use the terminal.
 
 ### List of 'make' Commands
 | *Command* | *Description* |
@@ -120,34 +115,29 @@ You can also set up a game shortcut with launch arguments to load directly into 
 
 ## WSL1 vs WSL2
 
-On Windows there are two big aspects that will affect your compile speed, the directory you install the source code to and your WSL version.
+On Windows, your compile speed depends on the directory you installed the source code to and your WSL version.
 
-You can check your current WSL version by typing `wsl --list --verbose` into a command prompt, which will also list the name of your distribution, and you can set the WSL version with `wsl --set-version <NameOfDistribution> <Version>`
+To check your current WSL version, enter `wsl --list --verbose` into a command prompt, which will also list the name of your distribution. Then you can set your WSL version with: `wsl --set-version <NameOfDistribution> <Version>`
 
-Whether you should use WSL1 or WSL2 depends on where you've installed your source code. See this chart:
+Whether you should use WSL1 or WSL2 depends on the location you've installed your source code:
 | | WSL1 | WSL2 |
 |:------- |:------------------- |:------------------- |
-| **C:\\Github\\keeperfx\\** | Fast | Slow
-| **\\\\wsl$ directory** | Slow | Fast
-
+| **Windows directory** <br> `C:\Github\keeperfx\` | Fast | Slow
+| **\\\\wsl$ directory** <br> `/home/username/keeperfx/` | Slow | Fast
 
 So with that in mind, your two options are:
-- Be on WSL1 with source code installed to a Windows directory
-- Be on WSL2 with source code installed to the `\\wsl$` directory
+- Be on WSL1 with source code installed in a Windows directory
+- Be on WSL2 with source code installed in the `\\wsl$` directory
 
-But because the second choice has increased complexity and makes Github Desktop very slow to access the files, we recommend you stick with WSL1 and install the source code to a Windows directory.
+But because the second option is more complex and slows down Github Desktop, we recommend WSL1 with the source code in a Windows directory.
 
-So if you ever get this popup, just click `Don't show again`, because WSL2 does not guarantee increased performance and can massively slow things down if you don't know what you're doing.
+So if you ever get this popup, just click `Don't show again`. WSL2 does not guarantee better performance and can massively slow things down if used incorrectly.
 ![Untitled](https://github.com/rainlizard/keeperfx/assets/15337628/0cdb211d-8ce3-48c4-8f13-4aeb3d4d596f)
-
-However if you'd still like to use WSL2 then be sure to install the source code to the `\\wsl$` directory by using `git clone` while in a WSL terminal (not a normal command prompt).
 
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
-   - **(Windows)**: If you encounter compilation issues, try resetting WSL and starting over:
+   - **(Windows)**: If you encounter compilation issues, you can try resetting WSL and starting over:
       - Open a command prompt and list distributions: `wsl --list`
       - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
-      - Opt for WSL2 instead of WSL1: `wsl --set-default-version 2`
       - Install Ubuntu: `wsl --install -d Ubuntu`
-   - Github Desktop users: Avoid using `File -> Clone repository` to the WSL directory. Instead please follow *step 5* and clone within a WSL terminal. However, afterwards you may use `Add local repository` and input the WSL directory you installed the source code to.
    - For any other issues, ask on the [discord](https://discord.gg/zKTjfDh).
