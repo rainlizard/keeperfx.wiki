@@ -43,7 +43,7 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
       - Download and install [Github Desktop](https://desktop.github.com/).
       - Open Github Desktop and sign in with your GitHub account.
       - Click `File -> Clone repository`.
-      - Switch to the `URL` tab, then paste the KeeperFX repository URL: `https://github.com/dkfans/keeperfx.git`
+      - Click the `URL` tab, then paste the KeeperFX repository URL: `https://github.com/dkfans/keeperfx.git`
       - Choose a local path where you want to download the source code, then click "Clone".
 
 ### 6. Open the Project in VSCode
@@ -79,18 +79,19 @@ After opening the project in VSCode for the first time, a `user.json` file will 
 If you prefer to compile manually rather than using the build task in VSCode, follow these steps:
 
 ### 1. Compile the Source Code
-- Open a terminal *(see step 4)*, be sure you've navigated to the source code (VSCode's terminal does this automatically), then:
-   - (Linux Users)
-      - Type `make all` to compile. For a faster compile, you can use `make -j8 all`.
+Open a terminal *(see step 4)*, be sure you've navigated to the source code (VSCode's terminal does this automatically), then:
+   - **(Linux Users)**
+      - Type `make all` to compile. For a faster compile, you can use `make -j8 all`
       - If you have problems compiling try running `make clean` first.
-    (Windows Users)
-      - Type `wsl make all` to compile. For a faster compile, use `wsl make -j8 all`.
+   - **(Windows Users)**
+      - Type `wsl make all` to compile. For a faster compile, use `wsl make -j8 all`
       - If you have problems compiling try running `wsl make clean` first.
+
 Once the compilation is complete, the compiled files will be located in the `/bin/` subfolder of your source code.
 
 ### 2. Transfer the Compiled Files to Your Game Directory
 - In the 'Explorer' tab of VSCode, find the `/bin/` directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
-- Manually copy the files from `/bin/` and paste them into your game directory, overwriting the existing files. Retain the copies in your `/bin/` directory for quicker future compilations.
+- Manually copy the files from `/bin/` and paste them into your game directory, overwriting the existing files.
 - For a more efficient method, use the terminal in VSCode with the command:
    ```
    cp bin/* /mnt/d/Games/DungeonKeeper/
