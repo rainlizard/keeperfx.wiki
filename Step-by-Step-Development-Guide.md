@@ -5,7 +5,7 @@ If you find any step in this guide unclear, seek out help on the [discord](https
 
 ### 2. Install Visual Studio Code
 
-   - Install [Visual Studio Code](https://code.visualstudio.com/), available for both Windows and Linux.
+   - Download and install [Visual Studio Code](https://code.visualstudio.com/), available for both Windows and Linux.
 
 ### 3. Set Up Your WSL Environment
 
@@ -35,22 +35,22 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
 ### 5. Clone the Source Code
    - **(Linux users)**
       - Open a terminal, navigate to the directory you want to install the source code to, then clone the KeeperFX source code:
-```
-cd ~
-git clone --recursive https://github.com/dkfans/keeperfx.git
-```
+         ```
+         cd ~
+         git clone --recursive https://github.com/dkfans/keeperfx.git
+         ```
    - **(Windows users)**
       - Download and install [Github Desktop](https://desktop.github.com/).
       - Open Github Desktop and sign in with your GitHub account.
       - Click `File -> Clone repository`.
-      - Switch to the `URL` tab, then paste the KeeperFX repository URL: https://github.com/dkfans/keeperfx.git.
+      - Switch to the `URL` tab, then paste the KeeperFX repository URL: `https://github.com/dkfans/keeperfx.git`
       - Choose a local path where you want to download the source code, then click "Clone".
 
 ### 6. Open the Project in VSCode
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
 
 ### 7. Configure the Game Directory
-   - After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. In order for the VSCode build task to work, this file needs to be edited to specify your game directory.
+After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` sub-directory. In order for the VSCode build task to work, this file needs to be edited to specify your game directory.
 
    - Navigate to the `/.vscode/` sub-directory and open the `user.json` file.
 
@@ -59,11 +59,11 @@ git clone --recursive https://github.com/dkfans/keeperfx.git
       ```
       "game_directory": "/home/username/.wine/drive_c/dungeonkeeper/",
       ```
-      - **(Windows users)** Example path: (be sure to use use forward slashes)
+      - **(Windows users)** Example path: (be sure to use forward slashes)
       ```
       "game_directory": "D:/Games/DungeonKeeper/",
       ```
-      - Modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
+      - You can modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
       - Save the file after editing it. If you get a 'parse error' be sure the comma `,` is in the correct place.
 
 ### 8. Run the Build Task
