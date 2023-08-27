@@ -131,7 +131,7 @@ So with that in mind, your two options are:
 
 But because the second option is more complex and slows down Github Desktop, we recommend staying with WSL1 with the source code in a Windows directory.
 
-So if VSCode ever prompts you about upgrading to WSL2, just click `Don't show again`. WSL2 does not guarantee better performance and can massively slow things down if used incorrectly.
+So if VSCode ever prompts you about upgrading to WSL2, just click `Don't show again`. WSL2 can massively slow things down if used incorrectly.
 
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
