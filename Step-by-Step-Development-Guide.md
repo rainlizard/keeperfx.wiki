@@ -11,14 +11,21 @@ If you find any step in this guide unclear, seek out help on the [discord](https
 
 WSL allows you run Linux commands on Windows, a necessity for compiling KeeperFX on Windows.
 
-   - **(Linux users)** Skip this step.
+   - **(Linux users)**
+      - Skip this step.
    - **(Windows users)**
       - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and type: `wsl --install`
-      - To launch WSL: either search for WSL in the Start Menu or type `wsl` into a command prompt. Within VSCode, you can activate WSL Mode (more on this in _step 6_)
 
 ### 4. Install Required Packages
+   First, let's open a terminal that accepts Linux commands:
+   - **(Linux users)**
+      - Option 1: Open your standard Linux terminal.
+      - Option 2: Open Visual Studio Code, press `Ctrl` + `~` to open VSCode's integrated terminal.
+   - **(Windows users)**
+      - Option 1: Search for WSL in the Start Menu or type `wsl` into a command prompt.
+      - Option 2: Open Visual Studio Code, press `Ctrl` + `~` to open VSCode's integrated terminal, then type `wsl` and press Enter to open the WSL terminal.
 
-   - Open a WSL terminal or Linux terminal and use these commands:
+   - Input these commands into your terminal:
       ```
       sudo apt update
       sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
