@@ -134,7 +134,7 @@ But because the second option is much more complex to set up and slows down Gith
 To take advantage of WSL2, you will have to:
 - Use the `git clone` command *(see step 5)* while in a WSL terminal (**not** a normal command prompt).
 - Install the VSCode WSL extension. Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
-- Open the project directory and navigate through your WSL directory to `keeperfx`.
+- Click `File -> Open Folder` and navigate through the WSL filesystem until you find `keeperfx` and open the project.
 - Edit the `user.json` game_directory path to use Linux formatting like so: `/mnt/d/Games/DungeonKeeper/`
 
 ## Troubleshooting
