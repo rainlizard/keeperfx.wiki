@@ -69,7 +69,7 @@ After opening the project in VSCode for the first time, a `user.json` file will 
    - Once compiled, the new executable will be automatically copied to your game directory and the game will automatically launch.
 
 ## Tips
-   - Your initial compilation might take a while, but subsequent compilations will be much quicker. However, any modifications made to header files (`.h/.hpp`) or switching branches will result in longer compile times again.
+   - Your initial compilation will take a while, but subsequent compilations will be very fast. Any modifications made to header files (`.h/.hpp`) will result in long compile times, but only until you compile again.
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
    - Press `Alt`+`F4` to close the game quickly.
 
