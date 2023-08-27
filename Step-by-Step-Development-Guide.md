@@ -132,7 +132,7 @@ So with that in mind, your two options are:
 But because the second option is much more complex to set up and slows down Github Desktop, we recommend staying on WSL1 with the source code in a Windows directory. If VSCode ever prompts you about upgrading to WSL2, you can ignore it and click `Don't show again`. WSL2 can massively slow things down if used incorrectly.
 
 To take advantage of WSL2, you will have to:
-- Use the `git clone` command *(see step 5)* while in a WSL terminal
+- Use the `git clone` command *(see step 5)* while in a WSL terminal.
 - Install the VSCode WSL extension. Click the blue icon in the bottom left corner to "Open a Remote Window" to enter WSL Mode.
 - Open the project directory and navigate through your WSL directory to `keeperfx`.
 - Edit the `user.json` game_directory path to use Linux formatting like so: `/mnt/d/Games/DungeonKeeper/`
