@@ -137,7 +137,7 @@ So if you ever get this popup, just click `Don't show again`. WSL2 does not guar
 ## Troubleshooting
    - **(Linux)**: On Ubuntu while compiling you may get the error `pkg_lang.mk:117: *** target pattern contains no '%'.  Stop.`, to fix this open the `pkg_lang.mk` file and comment out line 117 or whatever it is. (this may be a rare issue)
    - **(Windows)**: If you encounter compilation issues, you can try resetting WSL and starting over:
-      - Open a command prompt and list distributions: `wsl --list`
+      - Open a command prompt and list distributions: `wsl --list --verbose`
       - Uninstall the distribution: `wsl --unregister distroName` (replace 'distroName' with your listed distribution's name)
       - Install Ubuntu: `wsl --install -d Ubuntu`
    - For any other issues, ask on the [discord](https://discord.gg/zKTjfDh).
