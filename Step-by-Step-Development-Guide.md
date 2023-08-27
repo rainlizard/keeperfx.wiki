@@ -73,6 +73,7 @@ After opening the project in VSCode for the first time, a `user.json` file will 
 ## Tips
    - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
    - Press `Alt`+`F4` to close the game quickly.
+   - Don't worry too much if your first compile takes a long time, subsequent compiles will be a lot faster. But editing header files `.h/.hpp` will require the compile to take a long time again.
 
 ## Compiling Manually
 
@@ -91,7 +92,7 @@ Once the compilation is complete, the compiled files will be located in the `/bi
 
 ### 2. Transfer the Compiled Files to Your Game Directory
 - In the 'Explorer' tab of VSCode, find the `/bin/` directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
-- Manually copy the files from `/bin/` and paste them into your game directory, overwriting the existing files.
+- Copy the files from `/bin/` and paste them into your game directory, overwriting the existing files.
 - For a more efficient method, use the terminal in VSCode with the command:
    ```
    cp bin/* /mnt/d/Games/DungeonKeeper/
@@ -99,13 +100,8 @@ Once the compilation is complete, the compiled files will be located in the `/bi
 - **(Windows Users)** Ensure you use the Linux path format for your Dungeon Keeper game directory. For instance, `D:\Games\DungeonKeeper\` should be `/mnt/d/Games/DungeonKeeper/`.
 
 ### 3. Launch the Game
-- Go to your game directory and double-click on `keeperfx.exe`. You can also use a shortcut if you have one.
-- Alternatively, use the terminal in VSCode:
-   ```
-   cd /mnt/d/Games/DungeonKeeper/
-   /mnt/d/Games/DungeonKeeper/keeperfx.exe -level 00021 -campaign personal -nointro -alex -altinput
-   cd ~/keeperfx
-   ```
+- Go to your game directory and double-click on `keeperfx.exe`.
+You can also set up a game shortcut with launch arguments to load directly into a level, or use the terminal to launch it.
 
 ### List of 'make' Commands
 | *Command* | *Description* |
