@@ -79,10 +79,14 @@ After opening the project in VSCode for the first time, a `user.json` file will 
 If you prefer to compile manually rather than using the build task in VSCode, follow these steps:
 
 ### 1. Compile the Source Code
-- Open the terminal in VSCode by pressing `Ctrl` + `~`.
-- Type `make all` to compile. For a faster compile, you can use `make -j8 all`.
-- Once the compilation is complete, the compiled files will be located in the `/bin/` subfolder of your source code.
-- **(Windows users)** If you encounter any issues, ensure you're in WSL Mode. Refer to _step 6_ from the main guide.
+- Open a terminal *(see step 4)*, be sure you've navigated to the source code (VSCode's terminal does this automatically), then:
+   - (Linux Users)
+      - Type `make all` to compile. For a faster compile, you can use `make -j8 all`.
+      - If you have problems compiling try running `make clean` first.
+    (Windows Users)
+      - Type `wsl make all` to compile. For a faster compile, use `wsl make -j8 all`.
+      - If you have problems compiling try running `wsl make clean` first.
+Once the compilation is complete, the compiled files will be located in the `/bin/` subfolder of your source code.
 
 ### 2. Transfer the Compiled Files to Your Game Directory
 - In the 'Explorer' tab of VSCode, find the `/bin/` directory. Right-click on it and select "Reveal in Explorer" to view the compiled files.
