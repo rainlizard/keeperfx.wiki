@@ -26,23 +26,28 @@ First, let's open a terminal that accepts Linux commands:
       - Option 2: Open Visual Studio Code, press `Ctrl` + `~` to open VSCode's integrated terminal, then type `wsl` and press Enter to open the WSL terminal.
 
 Then input these commands into your terminal:
-   ```
-   sudo apt update
-   sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
-   ```
+```
+sudo apt update
+sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16 jq
+```
 
 
 ### 5. Clone the Source Code
-   - In a WSL terminal or Linux terminal:
-      - Navigate to the desired directory you want to install the source code to, such as your home folder: 
-      ```
-      cd ~
-      ```
-      - Then clone the KeeperFX source code using the command:
-      ```
-      git clone --recursive https://github.com/dkfans/keeperfx.git
-      ```
-   - **(Windows users)** Do not use a normal command prompt for `git clone`, this must be done inside a WSL terminal so that it's installed inside the WSL directory.
+   - **(Linux users)**
+      - Open a terminal, navigate to the directory you want to install the source code to, then clone the KeeperFX source code:
+```
+cd ~
+git clone --recursive https://github.com/dkfans/keeperfx.git
+```
+
+   - **(Windows users)**
+      - Download and install [Github Desktop](https://desktop.github.com/) if you haven't already.
+      - Open Github Desktop and sign in with your GitHub account.
+      - Click on File -> Clone repository.
+      - In the 'URL' tab, paste the KeeperFX repository URL: https://github.com/dkfans/keeperfx.git.
+      - Choose a local path where you want to download the source code.
+      - Click on the Clone button to start the cloning process.
+      - Once cloned, ensure that the source code is in a Windows directory, not the WSL directory for compatibility and performance reasons.
 
 ### 6. Open the Project in VSCode
    - **(Windows users)** Put VSCode in WSL Mode first before opening the project:
