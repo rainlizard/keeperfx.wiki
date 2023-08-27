@@ -76,7 +76,7 @@ After opening the project in VSCode for the first time, a `user.json` file will 
 
 ## Compiling Manually
 
-If you prefer to compile manually rather than using the build task in VSCode, follow these steps:
+If you prefer to compile manually rather than use the build task in VSCode, follow these steps:
 
 ### 1. Compile the Source Code
 Open a terminal *(see step 4)*, be sure you've navigated to the source code (VSCode's terminal does this automatically), then:
