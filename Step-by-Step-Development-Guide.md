@@ -117,7 +117,7 @@ Once the compilation is complete, the compiled files will be in the `/bin/` sub-
 
 On Windows, your compile speed depends on the directory you installed the source code to and your WSL version.
 
-To check your current WSL version, enter `wsl --list --verbose` into a command prompt, which will also list the name of your distribution. Then you can set your WSL version with: `wsl --set-version <NameOfDistribution> <Version>`
+To check your current WSL version, enter `wsl --list --verbose` into a command prompt, which will also list the name of your distribution. You can set your WSL version with: `wsl --set-version <NameOfDistribution> <Version>`
 
 Whether you should use WSL1 or WSL2 depends on the location you've installed your source code:
 | | WSL1 | WSL2 |
