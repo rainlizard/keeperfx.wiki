@@ -6,6 +6,7 @@ If you find any step in this guide unclear, seek out help on the [discord](https
 ### 2. Install Visual Studio Code
 
    - Download and install [Visual Studio Code](https://code.visualstudio.com/), available for both Windows and Linux.
+   - **(Windows users)** Optional: To silence linter complaints and remove red squiggly lines in VSCode, install/reinstall the [Windows SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-sdk/). It's not required for compilation but provides a cleaner coding environment.
 
 ### 3. Set Up Your WSL Environment
 
