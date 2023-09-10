@@ -49,7 +49,7 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
    - Click on the 'Extensions' tab (located on the left side), search for `@recommended` and install all recommended extensions.
 
-When first opening the project in VSCode, configuration files (`settings.json`, `launch.json`, or `linuxscript.sh`) will be automatically created in the `/.vscode/` folder. You can edit these files without git tracking the modifications. To revert to defaults, delete those files, then restart VSCode and they'll be recreated from the templates.
+When first opening the project in VSCode, configuration files (`settings.json`, `launch.json`, or `linuxscript.sh`) will be automatically created in the `/.vscode/` folder. You can edit these files without git tracking the modifications. To revert them to defaults, delete those files then restart VSCode and they'll be recreated from the templates.
 
 ### 7. Configure the Game Directory
 
@@ -57,8 +57,8 @@ When first opening the project in VSCode, configuration files (`settings.json`, 
   - In VSCode's 'Explorer' tab, navigate to `/.vscode/` and open `launch.json`.
   - Update the `"program"` and `"cwd"` fields with your game directory.
     ```json
-    "program": "D:/YourPath/DungeonKeeper/keeperfx.exe",
-    "cwd": "D:/YourPath/DungeonKeeper/",
+    "program": "C:/YourGamePath/keeperfx.exe",
+    "cwd": "C:/YourGamePath/",
     ```
   - Modify the `"args"` section to set the map and campaign/mappack you wish to load immediately upon game launch.
 
@@ -73,10 +73,14 @@ When first opening the project in VSCode, configuration files (`settings.json`, 
 Save the file after making changes.
 
 ### 8. Run the Build Task
-Windows users: `F5`
-Linux users: `Ctrl`+`Shift`+`B`
-   - In VSCode run the build task by pressing `Ctrl`+`Shift`+`B`. If an error occurs, follow its instructions or seek help.
-   - Once compiled, the new executable will be automatically copied to your game directory and the game will automatically launch.
+
+- **(Windows users)**
+  - In VSCode, compile the game by pressing `F5`
+
+- **(Linux users)**
+  - In VSCode, compile the game by pressing `Ctrl`+`Shift`+`B`
+
+If an error occurs, follow its instructions or seek help. Once compiled, the new executable will be automatically copied to your game directory, and the game will launch automatically.
 
 ## Tips
    - Your initial compilation will take a while, but subsequent compilations will be very fast. Any modifications made to header files (`.h/.hpp`) will result in long compile times, but only until you compile again.
