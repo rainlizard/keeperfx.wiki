@@ -53,23 +53,24 @@ When first opening the project in VSCode, configuration files (`settings.json`, 
 
 ### 7. Configure the Game Directory
 
+- **(Windows users)**
+  - In VSCode's 'Explorer' tab, navigate to `/.vscode/` and open `launch.json`.
+  - Update the `"program"` and `"cwd"` fields with your game directory.
+    ```json
+    "program": "D:/YourPath/DungeonKeeper/keeperfx.exe",
+    "cwd": "D:/YourPath/DungeonKeeper/",
+    ```
+  - Modify the `args` section to set the map and campaign/mappack you wish to load immediately upon game launch.
 
-When you first open the project in VSCode, essential configuration files (`launch.json`, `settings.json`, and `linuxscript.sh`) will be automatically created in the `/.vscode/` folder from template files. These files allow you to customize your settings without git tracking the changes. To reset them them to their defaults, delete the `.json` file then close and reopen VSCode and they will be recreated.
+- **(Linux users)**
+  - In the `/.vscode/` directory, open `linuxscript.sh`.
+  - Update the `game_directory` path to your KeeperFX game installation.
+    ```bash
+    game_directory="/path/to/your/DungeonKeeper/"
+    ```
+  - Modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
 
-After opening the project in VSCode for the first time, a `launch.json` file will be created in the `/.vscode/` folder. For the VSCode build task to function correctly, you'll need to modify this file to reference the directory of your KeeperFX game installation where the `keeperfx.exe` file is located.
-
-   - In the 'Explorer' tab of VSCode, open the `/.vscode/` sub-directory and open the `user.json` file.
-   - **Set Your Dungeon Keeper Directory**:
-      - **(Linux users)** Example path:
-      ```
-      "game_directory": "/home/username/.wine/drive_c/dungeonkeeper/",
-      ```
-      - **(Windows users)** Example path (be sure to use forward slashes):
-      ```
-      "game_directory": "D:/Games/DungeonKeeper/",
-      ```
-      - You can also modify the `game_arguments` section to set the map and campaign/mappack you wish to load immediately upon game launch.
-      - Save the file after editing it. If you get a 'parse error' be sure the comma placement is correct.
+Save the file after making changes.
 
 ### 8. Run the Build Task
 Windows users: `F5`
