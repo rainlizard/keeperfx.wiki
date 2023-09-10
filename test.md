@@ -84,9 +84,12 @@ Save the file after making changes.
 If an error occurs, follow its instructions or seek help. Once compiled, the new executable will be automatically copied to your game directory, and the game will launch automatically.
 
 ## Tips
-   - Your initial compilation will take a while, but subsequent compilations will be very fast. Any modifications made to header files (`.h/.hpp`) will result in long compile times, but only until you compile again.
-   - To speed up development, edit `keeperfx.cfg` in your game directory and set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
-   - Press `Alt`+`F4` to close the game quickly.
+- **Compilation time**: Your initial compile might take a while, but subsequent compiles will be very fast. Note that changes to header files (`.h/.hpp`) can cause longer compile times.
+- **Faster development**: In `keeperfx.cfg`, set `DISABLE_SPLASH_SCREENS=TRUE` and `SKIP_HEART_ZOOM=TRUE`
+- **Quick exit**: Press `Alt`+`F4` to instantly close the game.
+- **Debugging**:
+  - (Windows) After a crash, the executable will freeze for debugging and in VSCode you'll need to press `Shift`+`F5` or hit `F5` twice in order to exit the game.
+  - When a crash occurs, you might see an error like `function () at src/main.cpp:3386`. Here, `3386` is the line number where the crash happened. If this detail isn't provided, type: `-exec bt` in the debug console to help trace the cause of the crash.
 
 ## Compiling Manually
 
