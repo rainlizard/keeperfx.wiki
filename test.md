@@ -60,7 +60,7 @@ When first opening the project in VSCode, configuration files (`settings.json`, 
     "program": "D:/YourPath/DungeonKeeper/keeperfx.exe",
     "cwd": "D:/YourPath/DungeonKeeper/",
     ```
-  - Modify the `args` section to set the map and campaign/mappack you wish to load immediately upon game launch.
+  - Modify the `"args"` section to set the map and campaign/mappack you wish to load immediately upon game launch.
 
 - **(Linux users)**
   - In the `/.vscode/` directory, open `linuxscript.sh`.
