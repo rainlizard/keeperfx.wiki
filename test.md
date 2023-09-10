@@ -1,7 +1,7 @@
 If you find any step in this guide unclear, seek out help on the [discord](https://discord.gg/zKTjfDh).
 
 ### 1. Install KeeperFX Alpha
-   - Update to the [latest alpha patch](https://keeperfx.net/downloads) of KeeperFX. Without the latest files, the game will encounter issues when running the compiled executable.
+   - Update your game installation to the [latest alpha patch](https://keeperfx.net/downloads). Without the latest files, the game will encounter issues when launching the compiled executable.
 
 ### 2. Install Visual Studio Code
 
