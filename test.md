@@ -14,7 +14,7 @@ WSL allows you run Linux commands on Windows, essential for compiling KeeperFX o
    - **(Linux users)**
       - Skip this step.
    - **(Windows users)**
-      - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and type: `wsl --install`
+      - [Install WSL](https://learn.microsoft.com/en-us/windows/wsl/install#prerequisites): Open a command prompt and type: `wsl --install` then restart your PC to complete installation.
 
 ### 4. Install Required Packages
 First, let's open a terminal that accepts Linux commands:
