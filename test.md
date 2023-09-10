@@ -49,8 +49,10 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16
    - Click on `File -> Open Folder` and select the `keeperfx` directory that was created when you cloned the KeeperFX source code.
    - Click on the 'Extensions' tab (located on the left side), search for `@recommended` and install all recommended extensions.
 
-### 7. Configure the Game Directory
 When first opening the project in VSCode, configuration files (`settings.json`, `launch.json`, or `linuxscript.sh`) will be automatically created in the `/.vscode/` folder. You can edit these files without git tracking the modifications. To revert to defaults, delete those files, then restart VSCode and they'll be recreated from the templates.
+
+### 7. Configure the Game Directory
+
 
 When you first open the project in VSCode, essential configuration files (`launch.json`, `settings.json`, and `linuxscript.sh`) will be automatically created in the `/.vscode/` folder from template files. These files allow you to customize your settings without git tracking the changes. To reset them them to their defaults, delete the `.json` file then close and reopen VSCode and they will be recreated.
 
