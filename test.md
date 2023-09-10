@@ -50,7 +50,11 @@ sudo apt install -y build-essential g++-mingw-w64-i686 libpng16-16
    - Click on the 'Extensions' tab (located on the left side), search for `@recommended` and install all recommended extensions.
 
 ### 7. Configure the Game Directory
-After opening the project in VSCode for the first time, a `user.json` file will be created in the `/.vscode/` folder. For the VSCode build task to function correctly, you'll need to modify this file to reference the directory of your KeeperFX game installation where the `keeperfx.exe` file is located.
+When first opening the project in VSCode, configuration files (`settings.json`, `launch.json`, or `linuxscript.sh`) will be automatically created in the `/.vscode/` folder. You can edit these files without git tracking the modifications. To revert to defaults, delete those files, then restart VSCode and they'll be recreated from the templates.
+
+When you first open the project in VSCode, essential configuration files (`launch.json`, `settings.json`, and `linuxscript.sh`) will be automatically created in the `/.vscode/` folder from template files. These files allow you to customize your settings without git tracking the changes. To reset them them to their defaults, delete the `.json` file then close and reopen VSCode and they will be recreated.
+
+After opening the project in VSCode for the first time, a `launch.json` file will be created in the `/.vscode/` folder. For the VSCode build task to function correctly, you'll need to modify this file to reference the directory of your KeeperFX game installation where the `keeperfx.exe` file is located.
 
    - In the 'Explorer' tab of VSCode, open the `/.vscode/` sub-directory and open the `user.json` file.
    - **Set Your Dungeon Keeper Directory**:
@@ -66,6 +70,8 @@ After opening the project in VSCode for the first time, a `user.json` file will 
       - Save the file after editing it. If you get a 'parse error' be sure the comma placement is correct.
 
 ### 8. Run the Build Task
+Windows users: `F5`
+Linux users: `Ctrl`+`Shift`+`B`
    - In VSCode run the build task by pressing `Ctrl`+`Shift`+`B`. If an error occurs, follow its instructions or seek help.
    - Once compiled, the new executable will be automatically copied to your game directory and the game will automatically launch.
 
