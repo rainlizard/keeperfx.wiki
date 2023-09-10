@@ -73,7 +73,7 @@ When first opening the project in VSCode, configuration files (`settings.json`, 
 
 Save the file after making changes.
 
-### 8. Run the Build Task
+### 8. Compile
 
 - **(Windows users)**
   - In VSCode, compile the game by pressing `F5`
