@@ -33,10 +33,10 @@ If the host's matchmaking connection drops mid-join, Stage 1 fails immediately w
 | Host IPv6 | IPv6 Firewall | Port 5556 Forwarded | If hole punch fails |
 |---|---|---|---|
 | Disabled | | No | Connection fails |
-| Disabled | | Yes | Stage 3 (IPv4) |
+| Disabled | | Yes | Succeeds on IPv4 fallback |
 | Enabled | Blocking | No | Connection fails |
-| Enabled | Blocking | Yes | Stage 3 (IPv4) |
-| Enabled | Open | Any | Stage 2 (IPv6, if joiner also has IPv6) |
+| Enabled | Blocking | Yes | Succeeds on IPv4 fallback |
+| Enabled | Open* | Any | Succeeds on IPv6 fallback (if joiner also has IPv6) |
 
 *Firewall exceptions required on the host side: Windows Defender Firewall and the router's IPv6 firewall.
 
