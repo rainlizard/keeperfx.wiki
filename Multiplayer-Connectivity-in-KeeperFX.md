@@ -20,27 +20,11 @@ When you join a lobby, KeeperFX tries up to three sequential connection methods:
 
 | Stage | Method | Duration | Requirement |
 |---|---|---|---|
-| 1 | UDP Hole Punching | 5s | Matchmaking server |
+| 1 | UDP Hole Punching with Matchmaking server | 5s | |
 | 2 | IPv6 Direct Connect | 5s | Both players have IPv6 + firewall exceptions* |
 | 3 | IPv4 Direct Connect | 5s | Host has port 5556 forwarded |
 
 If all three fail, an error is shown. The full process takes up to 15 seconds (IPv4+IPv6 host) or 10 seconds (single-stack host).
-
-If the host's matchmaking connection drops mid-join, Stage 1 fails immediately with "Host not connected".
-
-### If matchmaking server holepunch fails
-
-| Has IPv6 | IPv6 Firewall | Port 5556 Forwarded | Result |
-|---|---|---|---|
-| Disabled | | No | Connection fails |
-| Disabled | | Yes | Succeeds on IPv4 fallback |
-| Enabled | Blocking | No | Connection fails |
-| Enabled | Blocking | Yes | Succeeds on IPv4 fallback |
-| Enabled | Open* | Any | Succeeds on IPv6 fallback (if both players have IPv6) |
-
-*Firewall exceptions required on the host side: Windows Defender Firewall and the router's IPv6 firewall.
-
----
 
 ## Hosting
 
@@ -59,6 +43,20 @@ If the matchmaking server becomes unreachable while hosting, your lobby disappea
 Forward UDP port 5556 to your PC's local IP in your router's settings. Search your router model + "port forwarding" for instructions.
 
 Port forwarding only applies to IPv4. For IPv6, see below.
+
+---
+
+### Host settings, if matchmaking server holepunch fails
+
+| Has IPv6 | IPv6 Firewall | Port 5556 Forwarded | Result |
+|---|---|---|---|
+| Disabled | | No | Connection fails |
+| Disabled | | Yes | Succeeds on IPv4 fallback |
+| Enabled | Blocking | No | Connection fails |
+| Enabled | Blocking | Yes | Succeeds on IPv4 fallback |
+| Enabled | Open* | Any | Succeeds on IPv6 fallback (if both players have IPv6) |
+
+*Firewall exceptions required on the host side: Windows Defender Firewall and the router's IPv6 firewall.
 
 ---
 
