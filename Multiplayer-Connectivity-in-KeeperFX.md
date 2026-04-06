@@ -30,7 +30,7 @@ If the host's matchmaking connection drops mid-join, Stage 1 fails immediately w
 
 ### Result by Host Configuration
 
-| Host IPv6 | IPv6 Firewall | Port 5556 Forwarded | If hole punch fails |
+| Has IPv6 | IPv6 Firewall | Port 5556 Forwarded | If hole punch fails |
 |---|---|---|---|
 | Disabled | | No | Connection fails |
 | Disabled | | Yes | Succeeds on IPv4 fallback |
