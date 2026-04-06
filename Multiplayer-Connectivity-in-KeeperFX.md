@@ -36,7 +36,7 @@ If the host's matchmaking connection drops mid-join, Stage 1 fails immediately w
 | Disabled | | Yes | Succeeds on IPv4 fallback |
 | Enabled | Blocking | No | Connection fails |
 | Enabled | Blocking | Yes | Succeeds on IPv4 fallback |
-| Enabled | Open* | Any | Succeeds on IPv6 fallback (if joiner also has IPv6) |
+| Enabled | Open* | Any | Succeeds on IPv6 fallback (if both players have IPv6) |
 
 *Firewall exceptions required on the host side: Windows Defender Firewall and the router's IPv6 firewall.
 
