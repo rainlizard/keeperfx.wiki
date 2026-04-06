@@ -1,5 +1,3 @@
-# Multiplayer Connectivity in KeeperFX
-
 KeeperFX multiplayer uses peer-to-peer UDP networking with a matchmaking signalling server. The server only relays connection info, all game traffic flows directly between players.
 
 ---
