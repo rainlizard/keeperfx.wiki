@@ -28,9 +28,9 @@ If all three fail, an error is shown. The full process takes up to 15 seconds (I
 
 If the host's matchmaking connection drops mid-join, Stage 1 fails immediately with "Host not connected".
 
-### Result by Host Configuration
+### If matchmaking server holepunch fails
 
-| Has IPv6 | IPv6 Firewall | Port 5556 Forwarded | If hole punch fails |
+| Has IPv6 | IPv6 Firewall | Port 5556 Forwarded | Result |
 |---|---|---|---|
 | Disabled | | No | Connection fails |
 | Disabled | | Yes | Succeeds on IPv4 fallback |
